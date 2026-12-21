@@ -1,0 +1,52 @@
+{
+  "title": "전자레인지 물 청소법",
+  "hook": "전자레인지 닦기 3분",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Dirty splattered interior of a microwave oven, harsh light, close-up slow slide, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "찌든 전자레인지",
+      "narration": "전자레인지 안쪽, 음식물이 튀어 지저분하죠."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands placing a microwave-safe bowl of water into a microwave, bright kitchen, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "물 담은 그릇",
+      "narration": "내열 그릇에 물을 담아 넣어 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Microwave window with steam fogging inside and a bowl glowing, close-up, warm light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "물 데우기",
+      "narration": "몇 분 돌려 안쪽에 김을 가득 채웁니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands carefully removing the hot bowl with oven mitts, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "뜨거우니 조심",
+      "narration": "그릇이 뜨거우니 꼭 장갑을 끼고 꺼내세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands wiping the microwave interior with a damp cloth, grime coming off easily, macro, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "슥슥 닦기",
+      "narration": "불어난 때는 젖은 행주로 쉽게 닦입니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Clean bright microwave interior, sparkling, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "반짝반짝",
+      "narration": "자주 하면 냄새도 덜 배어요."
+    }
+  ],
+  "description": "그릇에 물을 담아 돌려 전자레인지 안의 때를 불려 닦는 방법입니다.",
+  "hashtags": [
+    "전자레인지청소",
+    "청소꿀팁",
+    "주방청소",
+    "살림팁",
+    "생활정보"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "AI 모델 골라 쓰는 기준",
+  "hook": "모든 일에 비싼 AI는 필요 없어요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A small home server or router with blinking green and blue LEDs in a dark corner, cables neatly routed, slow dolly in, technical but calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "모든 일에 같은 AI?",
+      "narration": "모든 일을 가장 비싼 AI에게 시킬 필요는 없습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "간단한 일은 가벼운 모델",
+      "narration": "이름 바꾸기나 요약 같은 일은 가벼운 모델이면 충분합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "어려운 설계는 무거운 모델",
+      "narration": "설계처럼 어려운 판단은 성능 좋은 모델에게 맡깁니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Coins and a small calculator beside a glowing laptop on a dark desk, warm lamp and cool screen light mixed, slow push-in, thoughtful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "비용 차이를 비교해 보기",
+      "narration": "같은 일을 두 모델로 돌려 비용과 품질을 비교해 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "내 기준표를 메모해 두기",
+      "narration": "내 작업별 기준표를 메모해 두면 고민이 줄어듭니다."
+    }
+  ],
+  "description": "작업 난이도에 따라 AI 모델을 나눠 쓰는 기준을 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "AI모델",
+    "Claude",
+    "Codex",
+    "Gemini",
+    "AI빌더"
+  ]
+}

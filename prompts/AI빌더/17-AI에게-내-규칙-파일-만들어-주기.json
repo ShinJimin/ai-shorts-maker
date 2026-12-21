@@ -1,0 +1,46 @@
+{
+  "title": "AI에게 내 규칙 파일 만들어 주기",
+  "hook": "같은 말을 매번 반복하고 있다면",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A wall covered in colorful sticky notes with blurred scribbles, a hand sticking one more note (hand only), soft daylight, slow pan, creative mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "같은 말을 또 하고 있다면",
+      "narration": "AI에게 같은 말을 계속 반복하고 있지 않나요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "규칙을 한 파일에 모으기",
+      "narration": "반복되는 지시를 파일 하나에 모아 두세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "말투, 금지, 작업 위치",
+      "narration": "말투, 하지 말 것, 저장 위치 정도면 시작하기 충분합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "AI가 시작할 때 읽게 하기",
+      "narration": "AI가 작업 시작 때 그 파일을 읽도록 설정합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "짧게 유지하는 게 핵심",
+      "narration": "길어지면 안 읽으니 짧게 유지하는 게 핵심입니다."
+    }
+  ],
+  "description": "AI에게 매번 같은 지시를 반복하지 않도록 규칙 파일을 만들어 두는 방법을 일반 팁으로 소개합니다.",
+  "hashtags": [
+    "규칙파일",
+    "프롬프트",
+    "Claude",
+    "Codex",
+    "AI빌더"
+  ]
+}

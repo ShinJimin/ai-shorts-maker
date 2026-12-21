@@ -1,0 +1,50 @@
+{
+  "title": "눈 오는 밤, 작은 오두막",
+  "hook": "여긴 따뜻해요",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "느리고 포근한 오르골과 스트링, 겨울밤 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Wide establishing shot of a small wooden cabin in a snowy pine forest at blue hour, warm yellow light glowing from the windows, snow falling softly, slow cinematic dolly toward the cabin, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "눈 내리는 숲속 오두막",
+      "narration": "세상이 조용해지는 밤,"
+    },
+    {
+      "seconds": 5,
+      "prompt": "Close-up of snowflakes drifting past a glowing cabin window, warm light on the snow, shallow depth of field, slow motion, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "창문 너머 따뜻한 불빛",
+      "narration": "바깥은 추워도,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Chimney smoke rising into the snowy night sky, pine trees heavy with snow, faint stars between clouds, slow upward tilt, serene mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "굴뚝에서 피어오르는 연기",
+      "narration": "누군가의 온기가 기다려요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Interior of the cabin with a crackling fireplace, wool blanket on an armchair, steaming mug on a wooden table, slow push-in, warm amber glow, no people, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "타닥타닥 벽난로",
+      "narration": "당신의 자리도 여기 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Final wide shot of the cabin in falling snow, fading to a calm dark blue, slow pull-back, magical quiet mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "푹 쉬어요",
+      "narration": "오늘은 여기서 쉬어 가요."
+    }
+  ],
+  "description": "눈 내리는 밤 작은 오두막의 따뜻한 풍경. 겨울밤 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#눈",
+    "#오두막",
+    "#겨울",
+    "#벽난로"
+  ]
+}

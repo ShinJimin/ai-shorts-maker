@@ -1,0 +1,52 @@
+{
+  "title": "멀티탭 과부하 주의",
+  "hook": "멀티탭에 다 꽂으면 위험",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Power strip with many plugs inserted behind a desk, dim light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "문어발 멀티탭",
+      "narration": "멀티탭 하나에 가전제품을 많이 꽂고 있진 않나요?"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a hair dryer plug and a heater plug near a power strip, no brand, serious mood, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "고전력 제품 주의",
+      "narration": "히터나 드라이어처럼 전력을 많이 쓰는 제품은 한 곳에 몰아 쓰지 마세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand reading a rating label on a power strip, extreme close-up, text not readable, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "허용 용량 확인",
+      "narration": "멀티탭의 허용 용량 표시를 확인하세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand using a dry brush to clean dust off a plug, macro, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "먼지 청소",
+      "narration": "플러그에 쌓인 먼지는 마른 천으로 닦아 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands unplugging an unused appliance from a wall outlet, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "안 쓰는 건 뽑기",
+      "narration": "쓰지 않는 제품은 플러그를 뽑아 두세요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Tidy power strip with only two plugs, neat cables, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "정돈된 전선",
+      "narration": "안전이 먼저입니다."
+    }
+  ],
+  "description": "멀티탭 용량 확인, 먼지 청소 등 화재 예방 수칙입니다.",
+  "hashtags": [
+    "멀티탭",
+    "화재예방",
+    "안전수칙",
+    "전기안전",
+    "생활정보"
+  ]
+}

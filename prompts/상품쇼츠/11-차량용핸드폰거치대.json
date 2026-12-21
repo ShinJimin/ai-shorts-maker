@@ -1,0 +1,45 @@
+{
+  "title": "차량용 핸드폰 거치대",
+  "hook": "운전할 때 핸드폰, 이렇게 고정",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a phone holder mounted on a car dashboard with a blank dark phone screen, daylight, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "차량 거치대",
+      "narration": "운전 중 핸드폰 둘 곳이 애매했다면요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "close-up of the holder's adjustable arms gripping a phone, slow slide left, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "안정적인 고정",
+      "narration": "팔 부분이 조절되는 타입이 많아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "holder attached to an air vent, macro, slow tilt, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "송풍구 장착",
+      "narration": "송풍구형, 대시보드형 중 차량에 맞게 고르세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "car interior with dashboard and road view ahead, slow push in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "시야 확보",
+      "narration": "시야를 가리지 않는 위치에 설치하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "sunset on a quiet highway seen through the windshield, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "호환 기기 크기는 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "차량용 핸드폰 거치대. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#차량용품",
+    "#거치대"
+  ]
+}

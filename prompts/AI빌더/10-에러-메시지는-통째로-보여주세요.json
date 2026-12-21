@@ -1,0 +1,46 @@
+{
+  "title": "에러 메시지는 통째로 보여주세요",
+  "hook": "에러, 요약하지 말고 그대로",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A dark terminal-style window with blurred lines of text scrolling on a monitor, no readable characters, reflections on the desk, slow push-in, focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "에러가 났다면 일단 복사",
+      "narration": "에러가 나면 놀라지 말고 일단 복사부터 하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "설명 말고 원문 그대로",
+      "narration": "내 말로 요약하지 말고 원문 그대로 붙여 넣습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "무엇을 하다 났는지 함께",
+      "narration": "어떤 작업을 하다가 났는지도 한 줄 덧붙입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "한 번에 하나씩 고치기",
+      "narration": "고칠 방법이 여러 개면 한 번에 하나씩 적용해 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A small green plant on a desk beside a laptop glowing in a dark room, gentle light breathing, slow dolly, hopeful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "해결되면 원인도 물어보기",
+      "narration": "해결되면 원인도 물어봐야 같은 실수를 줄입니다."
+    }
+  ],
+  "description": "오류가 났을 때 AI에게 어떻게 알려야 해결이 빨라지는지 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "에러",
+    "오류해결",
+    "AI활용",
+    "코딩몰라도",
+    "AI빌더"
+  ]
+}

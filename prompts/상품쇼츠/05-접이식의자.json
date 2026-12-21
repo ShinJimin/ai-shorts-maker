@@ -1,0 +1,45 @@
+{
+  "title": "가벼운 접이식 캠핑 의자",
+  "hook": "캠핑 의자, 이렇게 접힙니다",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a folding camping chair set up on lakeside grass at golden hour, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "호숫가 캠핑 의자",
+      "narration": "노을 지는 호숫가에 의자 하나 펼쳐 놓으면 그게 힐링이죠."
+    },
+    {
+      "seconds": 6,
+      "prompt": "chair frame and fabric close-up with sturdy stitching, slow slide left, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "튼튼한 마감",
+      "narration": "프레임과 원단 마감은 꼭 살펴봐야 해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "chair folded flat leaning against a car trunk, slow tilt down, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "접으면 슬림",
+      "narration": "접으면 부피가 줄어 트렁크에 싣기 편해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "chair beside a small cup holder table with steaming coffee, slow push in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "컵홀더 활용",
+      "narration": "컵을 둘 곳이 있으면 더 편하죠."
+    },
+    {
+      "seconds": 6,
+      "prompt": "two chairs facing a calm lake at sunset, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "허용 하중과 크기는 상품 설명에서 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "가벼운 접이식 캠핑 의자. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#캠핑의자",
+    "#캠핑"
+  ]
+}

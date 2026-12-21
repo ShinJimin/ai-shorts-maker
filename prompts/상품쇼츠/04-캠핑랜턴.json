@@ -1,0 +1,45 @@
+{
+  "title": "감성 캠핑 LED 랜턴",
+  "hook": "밤 캠핑 분위기, 랜턴이 반이다",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a vintage-style LED camping lantern glowing amber on a picnic table beside a mint tent at twilight lakeside, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "호숫가 캠핑 밤",
+      "narration": "해 질 녘 호숫가, 따뜻하게 켜진 랜턴 하나."
+    },
+    {
+      "seconds": 6,
+      "prompt": "lantern hanging from a tent hook with soft bokeh lights, slow tilt up, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "텐트에 걸어서",
+      "narration": "텐트 고리에 걸어두면 은은한 조명이 돼요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "close-up of lantern dial being turned showing warm glow, macro, slow push in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "밝기 조절",
+      "narration": "밝기를 조절하는 타입이면 상황에 맞춰 쓰기 좋아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "lantern next to enamel mugs and a folded blanket on a camp table, slow slide right, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "캠핑 테이블",
+      "narration": "머그컵과 함께 두면 감성 캠핑 완성이에요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "wide shot of lakeside campsite at night with lantern glow and stars, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "방수, 배터리 시간은 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "감성 캠핑 LED 랜턴. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#캠핑랜턴",
+    "#캠핑용품"
+  ]
+}

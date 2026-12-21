@@ -1,0 +1,45 @@
+{
+  "title": "보온 텀블러 출근길",
+  "hook": "출근길 커피, 텀블러에",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a stainless steel tumbler on a cafe-style wooden table with morning light, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "출근길 텀블러",
+      "narration": "출근길에 따뜻한 커피 한 잔."
+    },
+    {
+      "seconds": 6,
+      "prompt": "lid close-up with a sliding opening, macro, slow slide left, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "한 손 개폐",
+      "narration": "뚜껑 구조를 살펴보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "tumbler next to a laptop and notebook on a desk, slow push in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "책상 위 친구",
+      "narration": "사무실 책상에도 잘 어울려요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "tumbler in a car cup holder with city street view, slow tilt, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "차량 컵홀더",
+      "narration": "컵홀더에 들어가는 크기인지 확인하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "sunrise cafe window with tumbler, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "보온 시간은 상품 정보를 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "보온 텀블러 출근길. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#텀블러",
+    "#출근템"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "전자레인지에 계란 돌리면 안 되는 이유",
+  "hook": "계란 전자레인지 금지",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Whole eggs in a bowl on a kitchen counter, soft morning light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "계란 한 판",
+      "narration": "간편하게 계란을 전자레인지로 삶고 싶죠?"
+    },
+    {
+      "seconds": 6,
+      "prompt": "A microwave oven interior with a plate, closed door, glowing light inside, tension mood, static shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "통째로 가열 금지",
+      "narration": "껍데기째 가열하면 속에서 압력이 올라 터질 수 있어 위험합니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands cracking an egg into a microwave-safe bowl, macro, bright kitchen light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "깨서 담기",
+      "narration": "계란은 깨서 그릇에 담아 익히세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand piercing the egg yolk with a fork in a ceramic bowl, close-up, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "노른자 찔러 주기",
+      "narration": "노른자를 포크로 찔러 주면 터질 위험을 줄일 수 있어요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Bowl covered with a loose plate cover in the microwave, steam slightly visible, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "뚜껑 덮어 가열",
+      "narration": "뚜껑은 느슨하게 덮고 짧게 나눠 돌려 주세요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Fluffy steamed egg in a small bowl on a wooden table, warm light, slow tilt, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "완성",
+      "narration": "꺼낼 때는 뜨거운 김을 조심하세요."
+    }
+  ],
+  "description": "계란을 통째로 전자레인지에 돌리면 터질 수 있는 이유와 안전한 대안입니다.",
+  "hashtags": [
+    "자취요리",
+    "계란",
+    "안전수칙",
+    "전자레인지",
+    "요리꿀팁"
+  ]
+}

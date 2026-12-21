@@ -1,0 +1,44 @@
+{
+  "title": "해질녘 바닷가 등대",
+  "hook": "등대가 있는 바다",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "잔잔한 어쿠스틱 기타와 바다 소리, 노을 감성",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Lighthouse on a rocky coast at sunset, golden sky, waves crashing softly, slow drone orbit, serene mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "노을 속 등대",
+      "narration": "길을 잃어도,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Waves on rocks with golden reflection, slow motion, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "부서지는 파도",
+      "narration": "불빛은 늘 거기 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Lighthouse beam turning at dusk over dark blue sea, first stars, slow push-in, mysterious calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "어둠을 비추는 빛",
+      "narration": "당신에게도 등대가 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Quiet harbor with small boats and warm dock lights at twilight, slow lateral glide, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "고요한 항구의 밤",
+      "narration": "오늘도 돌아올 곳이 있어요."
+    }
+  ],
+  "description": "해질녘 바닷가 등대의 풍경과 위로 문장. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#등대",
+    "#노을",
+    "#바다",
+    "#위로"
+  ]
+}

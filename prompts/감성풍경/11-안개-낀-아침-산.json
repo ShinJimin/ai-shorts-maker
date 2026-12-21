@@ -1,0 +1,44 @@
+{
+  "title": "안개 낀 아침 산",
+  "hook": "아침 안개 속으로",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "차분한 앰비언트 피아노와 새소리, 고요한 아침 분위기",
+  "scenes": [
+    {
+      "seconds": 7,
+      "prompt": "Mountain ridges layered in morning fog, sunrise glow between peaks, slow drone push forward, serene mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "안개 속 산등성이",
+      "narration": "보이지 않아도 길은 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Misty pine forest with soft god rays, drifting fog, slow dolly forward, ethereal mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "빛이 스며드는 숲",
+      "narration": "천천히 걸으면 돼요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Dewdrops on spider web in morning light, macro, shallow depth of field, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "이슬 맺힌 거미줄",
+      "narration": "작은 것에도 아침이 와요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Sea of clouds below a mountaintop at sunrise, golden light, slow tilt up, hopeful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "구름 위의 아침",
+      "narration": "오늘도 좋은 하루예요."
+    }
+  ],
+  "description": "안개 낀 아침의 산과 구름바다. 아침 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#안개",
+    "#아침",
+    "#산",
+    "#구름바다"
+  ]
+}

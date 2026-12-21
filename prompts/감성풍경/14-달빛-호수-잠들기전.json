@@ -1,0 +1,44 @@
+{
+  "title": "달빛 호수, 잠들기 전에",
+  "hook": "잠들기 전 1분",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "아주 느린 피아노 솔로, 오르골, 수면 유도 분위기",
+  "scenes": [
+    {
+      "seconds": 7,
+      "prompt": "Full moon over a still lake, silver reflection stretching across water, mist at the shoreline, slow forward glide, deeply calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "달빛이 내려앉은 호수",
+      "narration": "오늘 밤은 아무 걱정 마요."
+    },
+    {
+      "seconds": 7,
+      "prompt": "Rowboat resting on dark calm water with moonlight, ripples spreading, no people, slow lateral drift, tranquil mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "잔잔한 물결",
+      "narration": "생각은 물결처럼 가라앉아요."
+    },
+    {
+      "seconds": 7,
+      "prompt": "Moonlit reeds swaying slightly with fireflies, soft blue tone, slow push-in, dreamy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "달빛 아래 갈대",
+      "narration": "당신은 충분히 잘했어요."
+    },
+    {
+      "seconds": 7,
+      "prompt": "Clouds drifting across the moon slowly, stars shining, slow tilt up, sleepy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "잘 자요",
+      "narration": "좋은 꿈 꿔요."
+    }
+  ],
+  "description": "달빛 호수를 보며 잠들기 전 마음을 가라앉히는 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#달빛",
+    "#호수",
+    "#숙면",
+    "#잠들기전"
+  ]
+}

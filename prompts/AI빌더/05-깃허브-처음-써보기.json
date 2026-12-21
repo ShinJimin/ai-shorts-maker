@@ -1,0 +1,52 @@
+{
+  "title": "깃허브 처음 써보기",
+  "hook": "깃허브, 무섭지 않아요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "깃허브, 처음엔 낯설다",
+      "narration": "깃허브는 처음 보면 낯설지만, 핵심은 단순합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "코드를 저장하는 공책",
+      "narration": "쉽게 말해 작업 기록을 버전별로 남겨 두는 공책입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "계정 만들고 저장소 만들기",
+      "narration": "계정을 만들고 저장소라는 폴더 하나를 만들어 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A dark terminal-style window with blurred lines of text scrolling on a monitor, no readable characters, reflections on the desk, slow push-in, focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "커밋은 저장 버튼",
+      "narration": "커밋은 지금 상태를 이름 붙여 저장하는 일입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Abstract streams of glowing teal and blue data particles flowing through dark space, soft bokeh, slow drifting camera, futuristic and calm, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "망쳐도 되돌릴 수 있다",
+      "narration": "가장 큰 장점은 망쳐도 이전으로 되돌릴 수 있다는 점입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A small green plant on a desk beside a laptop glowing in a dark room, gentle light breathing, slow dolly, hopeful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "AI에게 명령어 물어보기",
+      "narration": "명령어는 외우지 말고 AI에게 물어보며 해 보세요."
+    }
+  ],
+  "description": "코딩을 몰라도 깃허브에서 시작해 볼 수 있는 첫 단계를 일반 가이드로 정리했습니다.",
+  "hashtags": [
+    "깃허브",
+    "GitHub",
+    "입문",
+    "코딩몰라도",
+    "AI빌더"
+  ]
+}

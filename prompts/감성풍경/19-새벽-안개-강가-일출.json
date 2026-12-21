@@ -1,0 +1,44 @@
+{
+  "title": "안개 낀 강가의 일출",
+  "hook": "해가 뜨는 소리",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "새소리가 섞인 서정적인 첼로와 피아노, 맑은 아침 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Misty river at dawn with silhouettes of trees, soft pink and gold sky, slow drone forward glide, serene mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "안개 낀 강가",
+      "narration": "새로운 하루가 열려요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Sun rising behind fog above the river, god rays across the water, slow tilt up, hopeful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "떠오르는 해",
+      "narration": "어제의 걱정은 두고 와요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Reeds with dew in golden light, close up, shallow depth of field, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "이슬 맺힌 갈대",
+      "narration": "오늘의 나는 오늘의 몫만큼만."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Flock of birds flying over the glowing river, slow lateral pan, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "날아오르는 새들",
+      "narration": "당신도 날아오를 거예요."
+    }
+  ],
+  "description": "안개 낀 강가의 일출. 아침을 여는 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#일출",
+    "#강",
+    "#안개",
+    "#아침"
+  ]
+}

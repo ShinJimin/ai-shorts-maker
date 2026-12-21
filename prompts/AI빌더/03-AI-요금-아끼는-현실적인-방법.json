@@ -1,0 +1,52 @@
+{
+  "title": "AI 요금 아끼는 현실적인 방법",
+  "hook": "AI 요금, 생각보다 새는 곳이 있어요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Coins and a small calculator beside a glowing laptop on a dark desk, warm lamp and cool screen light mixed, slow push-in, thoughtful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "AI 요금, 어디서 새나",
+      "narration": "AI를 쓰다 보면 요금이 은근히 새는 지점이 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A dark terminal-style window with blurred lines of text scrolling on a monitor, no readable characters, reflections on the desk, slow push-in, focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "긴 대화는 비용이 커진다",
+      "narration": "대화가 길어질수록 매번 지난 내용을 다시 읽어서 비용이 늘어납니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A wall covered in colorful sticky notes with blurred scribbles, a hand sticking one more note (hand only), soft daylight, slow pan, creative mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "작업마다 새 대화",
+      "narration": "작업이 바뀌면 새 대화를 여는 습관이 가장 효과적입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "쉬운 일은 가벼운 모델",
+      "narration": "간단한 일은 가벼운 모델에게, 어려운 일만 무거운 모델에게 맡겨 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "사용량 기록해 보기",
+      "narration": "한 주 동안 얼마나 쓰는지 메모해 보면 낭비가 보입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "정액제 vs 사용량 비교",
+      "narration": "내 사용 패턴에 맞는 요금 방식인지도 확인해 보세요."
+    }
+  ],
+  "description": "AI 사용료가 부담될 때 시도해 볼 만한 절약 습관을 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "AI요금",
+    "절약",
+    "Claude",
+    "Codex",
+    "AI빌더"
+  ]
+}

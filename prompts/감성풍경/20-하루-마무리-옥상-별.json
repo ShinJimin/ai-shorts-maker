@@ -1,0 +1,50 @@
+{
+  "title": "하루 마무리, 별이 뜨는 옥상",
+  "hook": "오늘의 마지막 문장",
+  "category": "감성풍경",
+  "target": "둘다",
+  "music": "차분한 피아노와 스트링의 여운 있는 곡, 밤 감성",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "City rooftop at dusk with string lights and empty chairs, skyline glowing, slow dolly forward, no people, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "하루가 저무는 옥상",
+      "narration": "오늘 하루도 고생했어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Skyline turning from orange to deep blue, windows lighting up, slow tilt up, serene mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "불이 하나둘 켜져요",
+      "narration": "못한 일보다 해낸 일을 기억해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of string lights bokeh in the night, soft glow, shallow depth of field, dreamy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "반짝이는 작은 불빛들",
+      "narration": "당신은 이미 충분히 괜찮은 사람이에요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Starry night sky above the city, slow tilt up, quiet awe mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "별이 뜨는 밤",
+      "narration": "내일의 당신에게 좋은 일만 있기를."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wide night skyline, slow pull-back, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "편안한 밤 되세요",
+      "narration": "잘 자요, 수고했어요."
+    }
+  ],
+  "description": "하루를 마무리하며 읽는 위로 문장 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#위로",
+    "#명언",
+    "#하루마무리",
+    "#굿나잇"
+  ]
+}

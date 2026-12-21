@@ -1,0 +1,52 @@
+{
+  "title": "전기장판 안전하게 쓰는 법",
+  "hook": "전기장판 접어 쓰면 위험",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Electric heating mat laid flat on a bed with a plain blanket, soft bedroom light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "전기장판 시즌",
+      "narration": "추운 날 고마운 전기장판, 안전하게 쓰는 법이 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Only hands folding an electric heating mat in the middle, slight crease visible, close-up, serious tone lighting, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "접어 쓰지 않기",
+      "narration": "장판을 접거나 구긴 채로 쓰면 열이 한곳에 몰려 위험할 수 있어요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand inspecting the power cord of a heating mat for damage, macro, bright side light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "코드 확인",
+      "narration": "전선이 상한 곳은 없는지 사용 전에 확인하세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand pulling the plug from a wall outlet near a bed, slow motion, calm light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "사용 후 플러그 뽑기",
+      "narration": "쓰지 않을 때는 전원을 끄고 플러그를 뽑아 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Space heater placed at a safe distance from a curtain and sofa in a living room, wide shot, slow pan, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "가연물과 거리",
+      "narration": "히터 주변에는 이불이나 옷 같은 타기 쉬운 물건을 두지 마세요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Warm bedroom with neatly flat made bed, cozy evening light, gentle drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "안전하게 따뜻하게",
+      "narration": "안전하게 쓰고 따뜻한 겨울 보내세요."
+    }
+  ],
+  "description": "겨울철 전기장판·전기히터를 안전하게 쓰는 기본 수칙입니다.",
+  "hashtags": [
+    "전기장판",
+    "안전수칙",
+    "화재예방",
+    "겨울",
+    "생활정보"
+  ]
+}

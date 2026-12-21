@@ -1,0 +1,52 @@
+{
+  "title": "욕실 곰팡이 막는 샤워 후 3가지",
+  "hook": "샤워 후 이것만 하세요",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Tiled bathroom wall with water drops after a shower, steam in the air, soft white light, slow pan, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "샤워 후 습기",
+      "narration": "곰팡이는 습기와 물기를 좋아합니다. 샤워 후 습관이 중요해요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands using a squeegee on a bathroom glass wall, water streaking down, side light, smooth motion, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "물기 제거",
+      "narration": "첫째, 스퀴지로 벽과 유리의 물기를 쓸어 내세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Bathroom ventilation fan on the ceiling and a slightly open door, bright light, slow tilt up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "환기하기",
+      "narration": "둘째, 환기팬을 켜고 문을 열어 습기를 빼 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands wiping silicone sealing line around a bathtub with a cloth, close-up macro, clean white, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "실리콘 라인 닦기",
+      "narration": "셋째, 곰팡이가 잘 생기는 실리콘 이음새를 닦아 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Bleach bottle and a separate acidic toilet cleaner bottle side by side on a bathroom shelf, plain unbranded bottles, slow push-in, serious mood, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "락스+산성세제 금지",
+      "narration": "락스와 산성 세제는 절대 섞지 마세요. 유독 가스가 발생해 위험합니다."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Only hands opening a bathroom window while wearing rubber gloves, bright fresh light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "환기하며 사용",
+      "narration": "청소할 때는 꼭 환기하세요."
+    }
+  ],
+  "description": "욕실 곰팡이를 줄이는 샤워 후 습관과 락스 사용 시 안전 수칙입니다.",
+  "hashtags": [
+    "욕실청소",
+    "곰팡이",
+    "청소꿀팁",
+    "안전수칙",
+    "생활정보"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "비 오는 날 창가에서",
+  "hook": "비 소리, 같이 들어요",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "빗소리 ASMR 위에 부드러운 피아노, 아주 느리고 포근한 분위기",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Close-up of rain droplets sliding down a large window pane, blurred warm city lights in the background bokeh, grey blue overcast tone, static camera with subtle rack focus, melancholic cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "창밖엔 비가 내려요",
+      "narration": "오늘은 비가 와서 다행이에요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Interior windowsill with a steaming ceramic mug of tea, a folded wool blanket and an open book, rain streaking the window behind, soft window light, slow push-in, cozy warm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "따뜻한 차 한 잔",
+      "narration": "아무것도 안 해도 되는 날."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a single raindrop gathering on the glass then running down, reflections of a blurry street, slow motion, tranquil mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "톡, 톡, 토독",
+      "narration": "빗소리가 마음을 씻어 줘요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wide shot of a rainy street seen from a window, wet pavement reflecting streetlamps, empty street, slow drift sideways, calm moody atmosphere, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "젖은 거리도 예뻐요",
+      "narration": "젖은 날에도 빛은 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Warm desk lamp glowing beside the rainy window, steam curling from the mug, very slow zoom out, comforting mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "천천히 쉬어가요",
+      "narration": "오늘 밤은 푹 쉬어요."
+    }
+  ],
+  "description": "비 오는 창가에서 빗소리와 함께 쉬어가는 영상. 공부, 휴식, 수면 배경으로 좋아요. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#비오는날",
+    "#빗소리",
+    "#창가",
+    "#ASMR"
+  ]
+}

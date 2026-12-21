@@ -1,0 +1,46 @@
+{
+  "title": "AI에게 먼저 계획부터 세우게 하기",
+  "hook": "만들기 전에 계획부터 받으세요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A wall covered in colorful sticky notes with blurred scribbles, a hand sticking one more note (hand only), soft daylight, slow pan, creative mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "바로 만들게 하면 망한다",
+      "narration": "바로 만들게 하면 엉뚱한 방향으로 갈 때가 많습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "먼저 계획만 써 달라고",
+      "narration": "코드는 쓰지 말고 계획만 먼저 써 달라고 요청해 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "계획에서 빼고 더하기",
+      "narration": "계획을 읽고 필요 없는 건 빼고, 빠진 건 더합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "승인하면 그때 시작",
+      "narration": "마음에 들면 그때 시작하라고 말해 줍니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "An analog desk clock ticking next to a glowing laptop, subtle time-lapse of light shifting from evening to night, slow push-in, patient mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "수정 시간이 크게 줄어든다",
+      "narration": "처음엔 느려 보여도 다시 만드는 시간이 줄어듭니다."
+    }
+  ],
+  "description": "AI에게 바로 코드를 짜게 하기보다 계획을 먼저 받아 보는 방법을 소개합니다.",
+  "hashtags": [
+    "AI계획",
+    "프롬프트",
+    "Claude",
+    "Codex",
+    "AI빌더"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "결로 줄이는 환기 습관",
+  "hook": "벽에 물방울 맺히는 이유",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Close-up of water droplets on a cold window glass at the corner of a room, side light, macro slow slide, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "창문에 맺힌 물방울",
+      "narration": "겨울에 창문에 물이 맺히는 걸 결로라고 해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro of warm moist air from a kettle steam rising near a cold window pane, soft backlight, slow motion, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "따뜻한 습기 + 찬 표면",
+      "narration": "실내 공기 속 수증기가 차가운 표면에 닿으면 물방울로 변하기 때문입니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands opening a window slightly, curtains moving in a gentle breeze, bright daylight, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "하루 몇 번 환기",
+      "narration": "그래서 하루에 몇 번, 잠깐이라도 창문을 열어 습한 공기를 내보내 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand wiping window sill with a dry microfiber cloth, clean white sill, top-down camera, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "물기 닦기",
+      "narration": "맺힌 물기는 바로 닦아 주면 곰팡이를 막는 데 도움이 됩니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Laundry drying rack placed in a small bedroom with a window, hazy light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "빨래 건조 주의",
+      "narration": "실내 빨래 건조는 습도를 높이니 환기와 함께 해 주세요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Dry bright clean window with no droplets, morning sun rays, peaceful mood, slow tilt up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "뽀송한 집",
+      "narration": "짧은 환기 습관만으로도 집이 훨씬 쾌적해집니다."
+    }
+  ],
+  "description": "겨울철 결로가 생기는 원리와 짧은 환기 습관을 알려드립니다.",
+  "hashtags": [
+    "결로",
+    "곰팡이예방",
+    "환기",
+    "겨울살림",
+    "생활정보"
+  ]
+}

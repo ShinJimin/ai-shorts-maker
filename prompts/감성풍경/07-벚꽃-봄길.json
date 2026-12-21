@@ -1,0 +1,44 @@
+{
+  "title": "벚꽃 흩날리는 봄길",
+  "hook": "봄이 왔어요",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "밝고 맑은 피아노와 바이올린, 봄 햇살 같은 따뜻한 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Tunnel of blooming cherry blossom trees along an empty path, pink petals falling in the breeze, soft sunlight, slow dolly forward, dreamy spring mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "벚꽃 터널을 걸어요",
+      "narration": "괜찮아요, 봄은 와요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Close-up of cherry blossom petals drifting through sunlight, slow motion, creamy bokeh, gentle mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "흩날리는 꽃잎",
+      "narration": "겨울이 길었어도,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Quiet riverside with cherry trees reflecting in water, petals floating on the surface, slow lateral glide, pastel pink tones, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "강물에 비친 분홍빛",
+      "narration": "꽃은 때가 되면 피어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wooden bench under a blooming tree with petals gathering on it, soft breeze, slow push-in, warm light, nostalgic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "빈 벤치에 내려앉은 봄",
+      "narration": "당신의 때도 곧 와요."
+    }
+  ],
+  "description": "벚꽃이 흩날리는 봄길을 걷는 영상. 봄 감성 힐링. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#벚꽃",
+    "#봄",
+    "#봄풍경",
+    "#꽃"
+  ]
+}

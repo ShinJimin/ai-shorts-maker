@@ -1,0 +1,44 @@
+{
+  "title": "눈 내리는 가로등 골목",
+  "hook": "첫눈이 내려요",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "따뜻한 피아노와 벨 소리, 겨울 감성 캐롤 느낌의 잔잔한 곡",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Quiet narrow alley with vintage street lamps and softly falling snow, warm glow on snowy ground, slow dolly forward, no people, nostalgic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "가로등 아래 눈",
+      "narration": "첫눈처럼 설레는 날이 와요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Close-up of snowflakes falling through a lamp's light, shallow depth of field, slow motion, magical mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "반짝이는 눈송이",
+      "narration": "차갑지만 포근해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Snow covered wooden bench and bare tree in a park at dusk, lamps glowing, slow lateral glide, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "눈 덮인 벤치",
+      "narration": "잠깐 앉아 쉬어 가요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Window of a small shop with warm lights and snowy glass, slow push-in, no people, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "따뜻한 창가 불빛",
+      "narration": "겨울도 따뜻할 수 있어요."
+    }
+  ],
+  "description": "눈 내리는 가로등 골목 겨울 감성 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#첫눈",
+    "#겨울",
+    "#가로등",
+    "#눈"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "겨울 창문 단열, 뽁뽁이 하나로",
+  "hook": "창문이 차가운 진짜 이유",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Close-up of a frosty winter window glass with condensation droplets, cold blue morning light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "차가운 겨울 창문",
+      "narration": "겨울에는 창문 근처가 유독 춥죠. 유리를 통해 열이 빠져나가기 때문입니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands visible spraying a light mist of water on a window pane with a spray bottle, soft daylight, static macro camera, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "유리에 물 분무",
+      "narration": "먼저 유리를 깨끗이 닦고 분무기로 물을 살짝 뿌려 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands pressing a sheet of bubble wrap with bubbles facing the glass onto a wet window, bright interior, slow dolly in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "뽁뽁이 붙이기",
+      "narration": "에어캡의 볼록한 면이 유리에 닿게 붙이면 접착제 없이도 붙습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wide view of a window fully covered with bubble wrap, warm living room with a sofa in soft golden light, slow pan right, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "공기층 단열",
+      "narration": "에어캡 속 공기층이 열 이동을 줄여 줘서 찬 기운이 덜 들어옵니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Close-up of window frame edge with bubble wrap neatly trimmed with scissors held by hands only, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "틈 없이 마무리",
+      "narration": "가장자리까지 꼼꼼하게 붙이면 효과가 더 좋아요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Cozy room interior seen through the bubble-wrapped window, warm lamp light, steam from a mug on a table, gentle camera drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "따뜻한 겨울 집",
+      "narration": "저렴하고 간단하니 이번 겨울에 한번 해 보세요."
+    }
+  ],
+  "description": "겨울철 창문 찬기를 줄이는 뽁뽁이(에어캡) 단열 방법을 소개합니다.",
+  "hashtags": [
+    "생활꿀팁",
+    "겨울난방",
+    "단열",
+    "뽁뽁이",
+    "자취꿀팁"
+  ]
+}

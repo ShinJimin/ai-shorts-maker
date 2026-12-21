@@ -1,0 +1,50 @@
+{
+  "title": "노을 지는 호숫가, 랜턴 하나",
+  "hook": "오늘도 수고했어요",
+  "category": "감성풍경",
+  "target": "둘다",
+  "music": "잔잔한 어쿠스틱 기타와 부드러운 피아노, 느린 템포, 따뜻한 로파이 질감",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Wide shot of a calm lake at sunset, tall pine trees on the shore, green grass in the foreground, a glowing warm lantern on the grass, golden orange sky reflecting on still water, camera slowly dollies forward toward the lantern, serene peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "호숫가에 노을이 내려요",
+      "narration": "오늘 하루, 정말 길었죠."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a glowing lantern on the grass, warm flame flicker, soft bokeh of the lake in background, golden hour backlight, tiny dust particles floating, slow gentle push-in, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "랜턴 불빛 하나면 충분해요",
+      "narration": "잠깐 숨 돌려도 괜찮아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Low angle through pine branches toward the sunset, sun rays filtering through needles, slight breeze moving branches, slow upward tilt, warm lens glow, tranquil mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "소나무 사이로 스며드는 빛",
+      "narration": "서두르지 않아도 해는 지고,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Gentle ripples on a lake surface reflecting pink and amber clouds, a few reeds in the foreground swaying, slow lateral glide, soft dusk haze, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "물결도 천천히 흘러가요",
+      "narration": "내일은 또 새로운 빛이 올 거예요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wide dusk shot of the lakeside, lantern glowing in blue hour, first stars appearing, slow pull-back crane movement, peaceful nostalgic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "오늘도 잘 버텼어요",
+      "narration": "그걸로 충분해요."
+    }
+  ],
+  "description": "노을 지는 호숫가에서 랜턴 하나 켜고 잠시 쉬어가요. 하루의 피로를 내려놓는 힐링 영상입니다. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#노을",
+    "#호수",
+    "#랜턴",
+    "#캠핑감성"
+  ]
+}

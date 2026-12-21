@@ -1,0 +1,45 @@
+{
+  "title": "에어프라이어 간단 요리",
+  "hook": "퇴근 후 간단 저녁은 이거",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a countertop air fryer in a tidy modern kitchen with morning light, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "주방 에어프라이어",
+      "narration": "퇴근하고 요리하기 귀찮을 때 떠오르는 주방 가전."
+    },
+    {
+      "seconds": 6,
+      "prompt": "open fryer basket with golden roasted vegetables and chicken pieces, steam rising, slow push in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "바삭한 요리",
+      "narration": "채소나 닭고기를 간단히 조리할 수 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "close-up of the control dial and digital panel without any text, slow slide right, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "간편한 조작",
+      "narration": "온도와 시간을 설정하는 방식이라 쉬워요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "removable basket being rinsed under the faucet, slow tilt, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "세척 편의",
+      "narration": "바스켓이 분리되면 설거지도 수월해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "kitchen counter at evening with plated meal beside the air fryer, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "용량은 가족 수에 맞춰 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "에어프라이어 간단 요리. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#에어프라이어",
+    "#주방용품"
+  ]
+}

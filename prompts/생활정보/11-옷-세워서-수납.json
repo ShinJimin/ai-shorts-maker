@@ -1,0 +1,52 @@
+{
+  "title": "서랍 옷 세워서 수납하기",
+  "hook": "서랍 열면 한눈에",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Messy drawer of stacked t-shirts, top-down view, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "엉킨 서랍",
+      "narration": "쌓아 둔 옷은 아래 옷을 꺼내기 어렵죠."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands folding a t-shirt into a neat rectangle on a bed, top-down, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "직사각형으로 접기",
+      "narration": "옷을 작은 직사각형으로 접어 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands folding the rectangle once more into a compact roll-free bundle, close-up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "한 번 더 접기",
+      "narration": "한 번 더 접으면 스스로 서는 크기가 됩니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands standing folded shirts upright in a drawer in a row, top-down, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "세워서 넣기",
+      "narration": "서랍에 세워서 나란히 넣어 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Drawer full of neatly upright folded clothes in varied colors, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "한눈에 보이기",
+      "narration": "위에서 보면 모든 옷이 한눈에 보여서 찾기 쉽습니다."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Closed drawer in a tidy bedroom with morning light, gentle drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "정돈 끝",
+      "narration": "옷을 꺼내도 흐트러지지 않아요."
+    }
+  ],
+  "description": "옷을 세워서 정리해 한눈에 찾는 서랍 수납법입니다.",
+  "hashtags": [
+    "정리수납",
+    "옷정리",
+    "서랍정리",
+    "살림팁",
+    "자취꿀팁"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "기름 불에는 물 금지",
+  "hook": "주방 불 났을 때 이것만은",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Frying pan with hot oil on a gas stove, close-up, kitchen low light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "기름 요리 중",
+      "narration": "튀김이나 볶음 중 기름에 불이 붙는 일이 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Small controlled flame in a pan on a stove edge, close-up, tense mood, no people, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "물을 부으면 안 돼요",
+      "narration": "이때 물을 부으면 기름이 튀면서 불이 더 커질 수 있어 절대 안 됩니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand turning off the gas stove knob, macro, calm light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "불부터 끄기",
+      "narration": "가능하다면 먼저 불을 끄세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands sliding a metal pot lid over the pan, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "뚜껑으로 덮기",
+      "narration": "뚜껑으로 덮으면 산소가 차단돼 불이 꺼질 수 있습니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Fire extinguisher mounted by a kitchen doorway, plain red cylinder no text, slow tilt, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "소화기 위치",
+      "narration": "소화기 위치를 평소에 알아 두세요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Calm clean kitchen with stove off, bright light, gentle drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "불은 예방이 최선",
+      "narration": "안전하게 요리하세요."
+    }
+  ],
+  "description": "조리 중 기름에 불이 붙었을 때 해서는 안 되는 행동과 기본 대처입니다.",
+  "hashtags": [
+    "주방안전",
+    "화재예방",
+    "안전수칙",
+    "요리안전",
+    "생활정보"
+  ]
+}

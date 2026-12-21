@@ -1,0 +1,52 @@
+{
+  "title": "세탁기 곰팡이 예방 습관",
+  "hook": "세탁기 냄새의 원인",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Closed front-load washing machine in a laundry room, dim light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "닫힌 세탁기",
+      "narration": "세탁이 끝난 뒤 문을 닫아 두면 안에 습기가 남습니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Macro of the rubber door gasket with water droplets, side light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "고무 패킹 물기",
+      "narration": "특히 고무 패킹 부분에 물이 고여 곰팡이가 생기기 쉬워요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand wiping the door gasket with a dry cloth, close-up, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "마른 천으로 닦기",
+      "narration": "마른 천으로 물기를 닦아 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands pulling the detergent drawer out slightly, macro, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "세제함 열어두기",
+      "narration": "세제함도 살짝 열어 말려 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Washing machine with the door left open, laundry room with soft window light, slow pan, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "문 열어 두기",
+      "narration": "문을 열어 두면 내부가 잘 말라 냄새를 줄이는 데 도움이 됩니다."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Clean fresh towels folded on a shelf beside the machine, gentle drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "상쾌한 빨래",
+      "narration": "작은 습관이 빨래 냄새를 지켜 줍니다."
+    }
+  ],
+  "description": "세탁 후 문을 열어 두어 세탁기 안의 습기와 냄새를 줄이는 습관입니다.",
+  "hashtags": [
+    "세탁기",
+    "곰팡이예방",
+    "살림팁",
+    "세탁꿀팁",
+    "생활정보"
+  ]
+}

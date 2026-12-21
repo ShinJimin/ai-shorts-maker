@@ -1,0 +1,44 @@
+{
+  "title": "새벽 바다가 건네는 말",
+  "hook": "새벽 바다, 가본 적 있나요",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "잔잔한 파도 소리와 앰비언트 신스 패드, 몽환적이고 넓은 느낌",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Aerial shot of a calm ocean at pre-dawn, deep blue and violet sky with thin pink horizon line, gentle waves, slow forward drone movement, serene mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "동트기 전, 바다",
+      "narration": "가장 어두운 시간 뒤에,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Waves rolling onto an empty sandy beach at dawn, foam spreading and retreating, soft pastel sky, low angle, slow tracking along the shore, tranquil mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "밀려오는 파도",
+      "narration": "언제나 아침이 와요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of foam and wet sand reflecting the first orange light, slow motion, shimmering, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "반짝이는 물거품",
+      "narration": "지나간 건 파도처럼 흘러가요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Sun rising at the ocean horizon, golden light spreading across water, seagulls as tiny silhouettes, slow camera tilt up, hopeful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "수평선 위로 해가 떠올라요",
+      "narration": "당신의 아침도 곧 밝아 올 거예요."
+    }
+  ],
+  "description": "새벽 바다의 파도와 일출. 마음이 복잡할 때 보는 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#새벽바다",
+    "#일출",
+    "#파도",
+    "#바다"
+  ]
+}

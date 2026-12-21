@@ -1,0 +1,44 @@
+{
+  "title": "비 오는 밤, 불 켜진 카페",
+  "hook": "비 오는 밤의 카페",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "재즈 피아노와 브러시 드럼, 빗소리, 따뜻한 밤 카페 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Exterior of a small cafe with warm glowing windows on a rainy night, wet street reflections, no people, slow dolly in, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "불 켜진 작은 카페",
+      "narration": "비 오는 밤엔,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Interior window table with a latte cup, steam rising, rain on the glass, warm bokeh, slow push-in, no people, intimate mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "따뜻한 라떼 한 잔",
+      "narration": "잠깐 멈춰도 괜찮아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a vintage record player spinning in a warm cafe, shallow depth of field, nostalgic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "LP 돌아가는 소리",
+      "narration": "음악이 위로가 되는 밤,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Rain falling on the cafe awning with warm light spill, slow tilt, quiet mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "처마 끝 빗방울",
+      "narration": "내일은 맑을 거예요."
+    }
+  ],
+  "description": "비 오는 밤 불 켜진 카페 풍경. 재즈와 빗소리. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#카페",
+    "#재즈",
+    "#비오는밤",
+    "#감성"
+  ]
+}

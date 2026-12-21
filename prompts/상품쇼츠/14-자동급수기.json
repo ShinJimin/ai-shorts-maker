@@ -1,0 +1,45 @@
+{
+  "title": "반려동물 자동 급수기",
+  "hook": "물 챙기기, 한결 편하게",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a clear pet water fountain with flowing water on a kitchen floor, no animals, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "자동 급수기",
+      "narration": "반려동물이 신선한 물을 마시게 해 주고 싶다면요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "macro of water streaming in a gentle arc, slow motion, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "흐르는 물",
+      "narration": "물이 흐르는 방식이 많아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "filter part being removed and placed on a counter, slow slide right, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "필터 교체",
+      "narration": "필터와 물통은 주기적으로 관리해 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "fountain beside a food bowl on a mat in a bright room, slow tilt, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "급식 공간",
+      "narration": "밥그릇 옆에 두기 좋아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "calm home corner with fountain in warm daylight, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "소음과 용량은 상품 설명을 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "반려동물 자동 급수기. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#급수기",
+    "#반려동물"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "숲속 빗소리 숙면 영상",
+  "hook": "눈을 감고 들어보세요",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "깊고 낮은 앰비언트 드론, 빗소리, 매우 느리고 잠이 오는 분위기",
+  "scenes": [
+    {
+      "seconds": 8,
+      "prompt": "Dense green forest in gentle rain, large ferns and moss, mist between trees, raindrops falling on leaves, very slow forward glide, deep calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "숲에 비가 내려요",
+      "narration": "숨을 깊게 들이쉬고,"
+    },
+    {
+      "seconds": 8,
+      "prompt": "Macro of raindrops on a large green leaf, slow motion, droplets dripping, soft green light, tranquil mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "잎사귀 위의 빗방울",
+      "narration": "천천히 내쉬어요."
+    },
+    {
+      "seconds": 8,
+      "prompt": "Stream flowing over mossy rocks in a misty forest, long exposure silky water, slow lateral drift, hypnotic calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "졸졸 흐르는 계곡",
+      "narration": "생각은 흘려보내요."
+    },
+    {
+      "seconds": 8,
+      "prompt": "Misty forest slowly darkening into blue night, fireflies faintly glowing, slow pull-back, dreamy sleepy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "잘 자요",
+      "narration": "푹 자요, 내일은 가벼울 거예요."
+    }
+  ],
+  "description": "숲속 빗소리로 잠드는 숙면 영상. 불면, 휴식에 추천. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#숙면",
+    "#잠오는영상",
+    "#빗소리",
+    "#ASMR"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "AI에게 일 잘 시키는 말투 5가지",
+  "hook": "AI가 말을 못 알아듣는 게 아닙니다",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "AI가 못 알아듣는 게 아님",
+      "narration": "같은 AI인데 결과가 들쭉날쭉하다면, 말투 때문일 수 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "1. 목적부터 말하기",
+      "narration": "첫째, 무엇을 하려는지 목적부터 먼저 말해 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "2. 완성 기준 적기",
+      "narration": "둘째, 어떻게 되면 성공인지 기준을 한 줄 적습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A wall covered in colorful sticky notes with blurred scribbles, a hand sticking one more note (hand only), soft daylight, slow pan, creative mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "3. 한 번에 하나씩",
+      "narration": "셋째, 요청은 한 번에 하나씩 쪼개서 보냅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "4. 하지 말 것도 말하기",
+      "narration": "넷째, 건드리면 안 되는 것도 미리 말해 둡니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A dark terminal-style window with blurred lines of text scrolling on a monitor, no readable characters, reflections on the desk, slow push-in, focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "5. 먼저 계획부터 요청",
+      "narration": "다섯째, 바로 만들기 전에 계획부터 보여 달라고 하세요."
+    }
+  ],
+  "description": "AI에게 일을 시킬 때 결과가 확 달라지는 말투 다섯 가지를 정리했습니다. 일반적인 팁이며 상황에 맞게 바꿔 쓰세요.",
+  "hashtags": [
+    "AI활용",
+    "프롬프트",
+    "Claude",
+    "코딩몰라도",
+    "AI빌더"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "충전식 손난로 휴대용",
+  "hook": "주머니에 쏙, 겨울 필수템",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a rechargeable pocket hand warmer lying on a snowy wooden bench, soft winter sunlight, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "주머니 손난로",
+      "narration": "겨울 바깥에서 손이 시리면 주머니 속 손난로가 생각나요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "hand warmer next to knitted gloves and a scarf on a table, warm window light, slow slide left, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "장갑 옆 필수템",
+      "narration": "장갑, 목도리와 함께 챙기기 좋아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "charging cable plugged into the hand warmer with a small indicator light glowing, macro, slow push in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "충전식 방식",
+      "narration": "충전해서 반복 사용하는 타입이라 편리해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "hand warmer placed in a backpack side pocket on a snowy trail background, slow pan, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "가방에 쏙",
+      "narration": "작고 가벼워서 가방에 넣기 좋아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "hand warmer and mittens on a snow-dusted railing at sunset, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "사용 시간과 안전 기능은 상품 설명을 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "충전식 손난로 휴대용. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#손난로",
+    "#겨울템"
+  ]
+}

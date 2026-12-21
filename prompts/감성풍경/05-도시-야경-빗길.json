@@ -1,0 +1,50 @@
+{
+  "title": "비 갠 밤, 도시의 불빛",
+  "hook": "도시도 쉬어 가요",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "로파이 재즈 힙합, 느린 비트, 밤 드라이브 느낌",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Wet city street at night after rain, neon and car lights reflecting on asphalt, empty crosswalk, slow forward dolly, teal and orange cinematic grade, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "비 갠 밤의 도시",
+      "narration": "반짝이는 불빛마다,"
+    },
+    {
+      "seconds": 5,
+      "prompt": "Close-up of traffic lights bokeh through a rain-speckled glass, soft colorful circles, slow rack focus, dreamy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "번지는 신호등 불빛",
+      "narration": "누군가의 하루가 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Aerial view of a city skyline at night with glittering windows, low mist between towers, slow drone glide, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "별처럼 켜진 창문들",
+      "narration": "당신의 하루도 빛나고 있었어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Rooftop ledge overlooking the city lights, puddle reflecting skyline, no people, slow pan, quiet reflective mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "조용한 옥상에서",
+      "narration": "이제 그만 내려놓아도 돼요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Quiet alley with a single warm street lamp and wet cobblestone, steam rising from a vent, slow push-in, nostalgic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "오늘도 수고했어요",
+      "narration": "편안한 밤 되세요."
+    }
+  ],
+  "description": "비 그친 밤 도시의 야경. 퇴근길 위로가 되는 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#도시야경",
+    "#야경",
+    "#로파이",
+    "#퇴근길"
+  ]
+}

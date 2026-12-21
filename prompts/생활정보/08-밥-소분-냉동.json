@@ -1,0 +1,52 @@
+{
+  "title": "밥 소분 냉동으로 맛 지키기",
+  "hook": "밥은 식기 전에 포장",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Steaming cooked rice in a rice cooker opened, warm light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "갓 지은 밥",
+      "narration": "밥을 많이 해 두면 남기 쉽죠."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands scooping rice into a plastic wrap on a small bowl, close-up, steam, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "한 끼 분량씩",
+      "narration": "한 끼 분량씩 나눠 담아 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands wrapping rice into a flat rounded shape in plastic wrap, macro, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "납작하게 포장",
+      "narration": "납작하게 포장하면 빨리 얼고 데우기도 쉬워요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Rice portions cooling on a tray, then a freezer container, medium shot, bright kitchen, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "식힌 뒤 냉동",
+      "narration": "한김 식힌 뒤 바로 냉동실에 넣으세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands placing frozen rice portion in a microwave safe bowl and covering loosely, close-up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "데워 먹기",
+      "narration": "먹을 때는 그릇에 담아 뚜껑을 덮고 전자레인지에 데워요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Steaming fresh-looking rice in a bowl with chopsticks resting beside it, warm light, slow tilt, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "따끈한 밥",
+      "narration": "따끈한 밥이 금방 완성됩니다."
+    }
+  ],
+  "description": "남은 밥을 뜨거울 때 소분해 냉동하고 데워 먹는 방법입니다.",
+  "hashtags": [
+    "자취요리",
+    "냉동밥",
+    "밥보관",
+    "살림팁",
+    "요리꿀팁"
+  ]
+}

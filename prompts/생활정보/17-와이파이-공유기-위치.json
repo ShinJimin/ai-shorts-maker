@@ -1,0 +1,52 @@
+{
+  "title": "와이파이 잘 터지게 공유기 위치",
+  "hook": "와이파이 느린 진짜 이유",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Wi-Fi router tucked in a corner behind a TV cabinet, dim light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "구석의 공유기",
+      "narration": "공유기를 구석이나 가구 뒤에 두면 신호가 약해질 수 있어요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands lifting a router from the floor to a shelf, medium shot, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "높은 곳으로",
+      "narration": "바닥보다 높은 곳에 두는 게 좋아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wide view of an apartment living room with a router on a central shelf, soft light, slow pan, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "집 중앙에",
+      "narration": "집의 중앙에 가깝게 두면 신호가 고르게 퍼집니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Router placed away from a metal cabinet and a fish tank, wide shot, clean light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "금속·물 피하기",
+      "narration": "금속이나 수조 같은 물체와는 떨어뜨려 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands adjusting router antennas to upright positions, macro, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "안테나 방향",
+      "narration": "안테나가 있다면 세워 주세요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Laptop on a sofa with a blurred browsing screen, no readable text, warm light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "빨라진 인터넷",
+      "narration": "위치만 바꿔도 달라질 수 있습니다."
+    }
+  ],
+  "description": "공유기 위치를 바꿔 와이파이 신호를 개선하는 기본 요령입니다.",
+  "hashtags": [
+    "와이파이",
+    "공유기",
+    "IT기초",
+    "인터넷팁",
+    "생활정보"
+  ]
+}

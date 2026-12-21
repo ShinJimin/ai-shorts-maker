@@ -1,0 +1,44 @@
+{
+  "title": "난롯가의 책 한 권",
+  "hook": "오늘은 쉬는 날",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "따뜻한 로파이 피아노와 LP 지직 소리, 포근한 실내 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Cozy living room with a crackling fireplace, armchair with a wool blanket and an open book, warm amber light, slow push-in, no people, comforting mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "난롯가의 오후",
+      "narration": "오늘은 쉬어도 돼요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a teacup with steam, book pages turning gently from a breeze, shallow depth of field, soft light, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "따뜻한 차와 책",
+      "narration": "아무것도 증명하지 않아도 돼요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Cat-sized empty cushion near window with snow outside, soft light, slow lateral drift, no people, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "창밖엔 눈이 와요",
+      "narration": "느린 하루도 좋은 하루예요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Flames flicker in the fireplace, close up, shallow depth of field, hypnotic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "타오르는 불꽃",
+      "narration": "마음이 따뜻해졌나요?"
+    }
+  ],
+  "description": "난롯가에서 책과 차 한 잔. 겨울 실내 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#난로",
+    "#책",
+    "#차",
+    "#휴식"
+  ]
+}

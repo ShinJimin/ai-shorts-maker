@@ -1,0 +1,52 @@
+{
+  "title": "중요한 파일 백업, 한 곳은 위험",
+  "hook": "파일이 갑자기 사라지면",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Laptop on a desk in a dim room with a blank dark screen, slow push-in, worried mood, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "갑작스러운 고장",
+      "narration": "컴퓨터가 갑자기 고장 나면 파일이 사라질 수 있어요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands holding a small external hard drive, macro, soft desk lamp, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "외장 하드",
+      "narration": "저장 장치는 영원히 쓸 수 없는 물건이라 백업이 필요합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Only hands plugging an external hard drive into a laptop, blurred non-readable screen, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "한 곳 더 복사",
+      "narration": "중요한 파일은 최소한 두 곳 이상에 보관하세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Abstract cloud storage concept shown as a laptop and a glowing soft light above it, no text, slow drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "클라우드 활용",
+      "narration": "클라우드 서비스를 함께 쓰면 더 안전합니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands labeling a USB drive with a blank sticker, macro, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "백업 주기 정하기",
+      "narration": "주기적으로 백업하는 습관도 중요해요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Tidy desk with laptop and drive in morning light, gentle dolly back, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "안심 정리",
+      "narration": "백업은 늦기 전에 하세요."
+    }
+  ],
+  "description": "중요 파일을 두 곳 이상에 보관하는 백업 습관을 소개합니다.",
+  "hashtags": [
+    "백업",
+    "컴퓨터팁",
+    "IT기초",
+    "데이터관리",
+    "생활정보"
+  ]
+}

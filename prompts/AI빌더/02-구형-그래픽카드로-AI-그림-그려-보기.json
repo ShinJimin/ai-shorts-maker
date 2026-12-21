@@ -1,0 +1,52 @@
+{
+  "title": "구형 그래픽카드로 AI 그림 그려 보기",
+  "hook": "오래된 그래픽카드, 될까요?",
+  "category": "AI빌더",
+  "target": "pickle",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Close-up of an older graphics card inside a PC case, fans slowly spinning, faint LED glow, dust particles in the light, slow orbiting camera, nostalgic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "오래된 그래픽카드, 될까?",
+      "narration": "오래된 그래픽카드로 AI 그림이 될지 한번 시도해 봅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "먼저 메모리 용량 확인",
+      "narration": "먼저 확인할 건 그래픽 메모리 용량입니다. 이게 가장 큰 변수예요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Abstract streams of glowing teal and blue data particles flowing through dark space, soft bokeh, slow drifting camera, futuristic and calm, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "작은 모델부터 시도",
+      "narration": "처음엔 가벼운 모델과 작은 해상도로 시작하는 게 안전합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "An analog desk clock ticking next to a glowing laptop, subtle time-lapse of light shifting from evening to night, slow push-in, patient mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "느려도 일단 돌아간다",
+      "narration": "느릴 수 있지만, 돌아간다는 것만으로도 첫 성공입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of an older graphics card inside a PC case, fans slowly spinning, faint LED glow, dust particles in the light, slow orbiting camera, nostalgic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "안 되면 클라우드도 방법",
+      "narration": "끝내 안 되면 시간 단위로 빌리는 방법도 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Coins and a small calculator beside a glowing laptop on a dark desk, warm lamp and cool screen light mixed, slow push-in, thoughtful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "비용과 시간 비교",
+      "narration": "내 장비를 쓰는 값과 빌리는 값을 비교해 보세요."
+    }
+  ],
+  "description": "몇 년 된 그래픽카드로 AI 그림을 만들 수 있는지 시도해 보는 과정을 일반적인 방식으로 소개합니다. 성능은 장비마다 다릅니다.",
+  "hashtags": [
+    "AI그림",
+    "그래픽카드",
+    "로컬AI",
+    "스테이블디퓨전",
+    "AI빌더"
+  ]
+}

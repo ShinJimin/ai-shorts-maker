@@ -1,0 +1,44 @@
+{
+  "title": "눈 속의 모닥불 캠핑",
+  "hook": "타닥타닥, 불멍 시간",
+  "category": "감성풍경",
+  "target": "codex",
+  "music": "모닥불 소리 ASMR와 낮은 어쿠스틱 기타, 포근한 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Campfire burning in a snowy clearing at night, orange sparks rising, tent glowing in the background, slow push-in, warm cinematic contrast with blue snow, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "눈 속의 모닥불",
+      "narration": "타오르는 불을 보면,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of crackling firewood with glowing embers, sparks flying upward, shallow depth of field, hypnotic mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "타닥타닥",
+      "narration": "마음도 따뜻해져요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Glowing orange tent in a snowy pine forest at night, snowflakes drifting, slow lateral glide, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "따뜻한 텐트 불빛",
+      "narration": "추운 밤에도 온기는 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Starry sky above snowy pines, smoke from fire drifting upward, slow tilt up to the stars, quiet awe mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "별빛 아래에서",
+      "narration": "오늘도 편히 쉬어요."
+    }
+  ],
+  "description": "눈 내린 겨울 캠핑장의 모닥불. 불멍 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#불멍",
+    "#모닥불",
+    "#겨울캠핑",
+    "#캠핑"
+  ]
+}

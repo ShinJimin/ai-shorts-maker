@@ -1,0 +1,46 @@
+{
+  "title": "AI로 작은 웹페이지 첫 시도",
+  "hook": "웹페이지, 한 페이지부터 시작",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "작은 웹페이지 하나 만들기",
+      "narration": "AI와 함께 작은 웹페이지 하나를 만들어 봅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "먼저 종이에 구상하기",
+      "narration": "먼저 종이에 어떤 모양일지 대충 그려 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "한 화면만 만들어 달라고",
+      "narration": "여러 기능 말고 한 화면만 만들어 달라고 요청합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Abstract streams of glowing teal and blue data particles flowing through dark space, soft bokeh, slow drifting camera, futuristic and calm, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "브라우저로 바로 열어 확인",
+      "narration": "만들어진 파일은 브라우저로 열어서 바로 확인합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A wall covered in colorful sticky notes with blurred scribbles, a hand sticking one more note (hand only), soft daylight, slow pan, creative mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "안 맞으면 한 줄씩",
+      "narration": "마음에 안 드는 곳은 한 줄씩 짚어서 고쳐 달라고 하세요."
+    }
+  ],
+  "description": "코딩을 모르는 사람이 AI와 함께 아주 작은 웹페이지를 만들어 보는 첫 시도 방법입니다.",
+  "hashtags": [
+    "웹페이지",
+    "AI코딩",
+    "입문",
+    "Claude",
+    "AI빌더"
+  ]
+}

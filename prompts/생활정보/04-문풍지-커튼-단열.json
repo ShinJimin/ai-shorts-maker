@@ -1,0 +1,52 @@
+{
+  "title": "문틈과 커튼으로 찬바람 막기",
+  "hook": "난방해도 춥다면 이곳",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Low-angle close-up of a gap under an apartment entrance door with light leaking in, cold tone, slow slide, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "문틈 외풍",
+      "narration": "난방을 해도 춥다면 문틈으로 바람이 들어오고 있을지 몰라요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands peeling and sticking a foam weatherstrip tape along a door frame, macro, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "문풍지 붙이기",
+      "narration": "문틀에 문풍지를 붙이면 틈새 바람을 줄일 수 있어요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands placing a fabric draft stopper along the bottom of a door, warm interior hallway, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "문 아래 틈 막기",
+      "narration": "문 아래 틈은 바람막이 쿠션으로 막아 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Thick heavy curtains hanging down to near the floor in a living room, warm lamp light, slow dolly forward, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "두꺼운 커튼",
+      "narration": "두꺼운 커튼은 창가의 찬 공기가 방으로 퍼지는 걸 줄여 줍니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands closing the curtains at dusk, window behind, warm cozy atmosphere, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "해지면 닫기",
+      "narration": "해가 지면 커튼을 닫아 주면 더 좋습니다."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Cozy living room with blanket on sofa and glowing lamp, gentle camera drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "포근한 거실",
+      "narration": "작은 틈 막기가 큰 차이를 만듭니다."
+    }
+  ],
+  "description": "현관·문틈 문풍지와 두꺼운 커튼으로 겨울 찬바람을 줄이는 방법입니다.",
+  "hashtags": [
+    "문풍지",
+    "단열커튼",
+    "겨울난방",
+    "난방비절약",
+    "생활꿀팁"
+  ]
+}

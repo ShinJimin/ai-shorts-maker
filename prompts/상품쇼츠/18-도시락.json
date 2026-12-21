@@ -1,0 +1,45 @@
+{
+  "title": "전자레인지 도시락통",
+  "hook": "점심값 고민, 도시락으로",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a glass lunch box with neatly arranged rice and side dishes on a desk, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "점심 도시락",
+      "narration": "점심 메뉴 고민, 도시락으로 줄여 볼까요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "lid with a steam vent being lifted, close-up, slow motion, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "전자레인지용",
+      "narration": "전자레인지 사용 가능 여부를 확인하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "divided compartments top view, slow push in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "칸 나누기",
+      "narration": "칸이 나뉘어 있으면 반찬 섞임을 줄여요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "lunch bag with the box in a bright office pantry, slow pan right, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "가방에 쏙",
+      "narration": "도시락 가방과 함께 챙겨요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "table with finished lunch and sunlight, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "용량은 식사량에 맞게 고르세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "전자레인지 도시락통. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#도시락",
+    "#점심"
+  ]
+}

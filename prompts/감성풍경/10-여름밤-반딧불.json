@@ -1,0 +1,44 @@
+{
+  "title": "여름밤 반딧불이 숲",
+  "hook": "작은 빛들이 반짝여요",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "몽환적인 오르골과 신스 패드, 여름밤 풀벌레 소리",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Dark summer meadow at night with hundreds of fireflies glowing yellow-green, tall grass swaying, slow forward glide low to the ground, magical mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "반딧불이 날아올라요",
+      "narration": "작은 빛도 어둠을 밝혀요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a firefly resting on a blade of grass glowing softly, macro bokeh, shallow depth of field, gentle mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "풀잎 위의 작은 빛",
+      "narration": "당신도 그런 빛이에요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Forest edge at night with fireflies among trees, faint blue moonlight, slow lateral drift, dreamy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "별처럼 흩어진 불빛",
+      "narration": "보이지 않아도 빛나고 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wide shot of meadow and a starry sky, fireflies rising, slow tilt up, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "여름밤의 선물",
+      "narration": "오늘 밤은 편히 자요."
+    }
+  ],
+  "description": "여름밤 반딧불이 가득한 숲과 초원. 감성 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#반딧불",
+    "#여름밤",
+    "#여름",
+    "#숲"
+  ]
+}

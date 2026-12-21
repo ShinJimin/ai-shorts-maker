@@ -1,0 +1,45 @@
+{
+  "title": "침실 무드등 조명",
+  "hook": "방 분위기 바꾸는 작은 조명",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a small warm mood lamp glowing on a bedside table in a dim bedroom, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "침실 무드등",
+      "narration": "퇴근 후 방 안 조명이 분위기를 정해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "macro of soft light gradient on a textured wall, slow slide right, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "은은한 빛",
+      "narration": "은은한 빛이 벽에 번져요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "lamp beside a stack of books and a plant, slow tilt, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "책과 함께",
+      "narration": "독서할 때도 아늑해 보여요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "lamp on a shelf in a minimalist room with a window at night, slow pan, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "인테리어 소품",
+      "narration": "선반 위 포인트 소품으로 좋아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "dark cozy room lit only by the lamp, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "밝기와 색 온도는 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "침실 무드등 조명. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#무드등",
+    "#인테리어"
+  ]
+}

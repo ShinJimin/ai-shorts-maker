@@ -1,0 +1,44 @@
+{
+  "title": "별 가득한 밤하늘 아래",
+  "hook": "별 보러 갈래요?",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "넓은 공간감의 앰비언트 피아노와 신스, 우주적이고 고요한 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Small camping tent glowing softly under a vast Milky Way sky, silhouette of mountains, slow push-in, awe mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "별이 쏟아지는 밤",
+      "narration": "우린 참 작지만,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Timelapse of stars moving across the sky above pine tree silhouettes, slow tilt, magical mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "흘러가는 별들",
+      "narration": "그래서 더 소중해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a lantern on a camping table with dark starry sky behind, warm glow, shallow depth of field, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "랜턴 하나, 별 하나",
+      "narration": "오늘 하루도 잘했어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Shooting star streaking over a calm lake reflecting stars, slow lateral glide, wonder mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "소원을 빌어요",
+      "narration": "당신의 밤이 평안하기를."
+    }
+  ],
+  "description": "별이 가득한 캠핑의 밤. 은하수와 랜턴. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#별",
+    "#은하수",
+    "#캠핑",
+    "#밤하늘"
+  ]
+}

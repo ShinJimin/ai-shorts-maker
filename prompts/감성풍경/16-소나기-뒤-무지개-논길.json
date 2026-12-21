@@ -1,0 +1,44 @@
+{
+  "title": "소나기 뒤 무지개",
+  "hook": "비가 그치면",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "밝고 상쾌한 어쿠스틱 기타와 휘파람, 여름 오후 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Green rice paddy fields after summer rain, dark clouds clearing, wet leaves sparkling, slow drone glide, fresh mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "소나기가 그친 들판",
+      "narration": "한바탕 지나가고 나면,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "A vivid rainbow arching over green fields and distant mountains, soft sunlight, slow tilt up, hopeful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "하늘에 걸린 무지개",
+      "narration": "꼭 맑은 날이 와요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Close-up of rain drops on rice leaves glittering in sunlight, macro, shallow depth of field, calm mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "반짝이는 물방울",
+      "narration": "젖은 만큼 푸르러져요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Country road with puddles reflecting blue sky, slow dolly forward, peaceful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "물웅덩이에 비친 하늘",
+      "narration": "힘든 날 뒤엔 하늘이 있어요."
+    }
+  ],
+  "description": "소나기 뒤 무지개가 뜬 시골 논길. 상쾌한 힐링 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#무지개",
+    "#소나기",
+    "#여름",
+    "#시골"
+  ]
+}

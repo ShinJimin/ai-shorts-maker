@@ -1,0 +1,45 @@
+{
+  "title": "가벼운 무선 청소기",
+  "hook": "청소가 귀찮을 땐 무선으로",
+  "category": "상품쇼츠",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "a lightweight cordless stick vacuum standing in a sunlit living room, slow dolly in, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "거실 무선청소기",
+      "narration": "선 때문에 청소가 귀찮았다면 무선이 편해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "vacuum head gliding over a wooden floor with dust motes in sunlight, slow tracking shot, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "바닥 청소",
+      "narration": "마룻바닥을 슥슥 밀어 청소할 수 있어요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "detachable small nozzle attachments laid out on a table, slow slide left, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "다양한 헤드",
+      "narration": "틈새용 헤드가 있으면 구석 청소에 좋아요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "vacuum docked on a wall mount in a hallway, slow tilt up, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "벽에 거치",
+      "narration": "거치대에 두면 공간도 덜 차지해요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "clean bright living room with soft afternoon light, slow pull back, vertical 9:16, photorealistic cinematic product video, warm soft lighting, slow smooth camera movement, shallow depth of field, no text, no logo, no people",
+      "caption": "이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다",
+      "narration": "사용 시간과 무게는 상품 설명을 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다."
+    }
+  ],
+  "description": "가벼운 무선 청소기. 구매 전 크기, 사양, 사용 방법은 상품 상세 정보에서 꼭 확인하세요. 이 영상은 쿠팡파트너스 활동의 일환으로 수수료를 받을 수 있습니다.",
+  "hashtags": [
+    "#쇼츠",
+    "#쿠팡파트너스",
+    "#무선청소기",
+    "#청소템"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "가습기 청결 관리의 기본",
+  "hook": "가습기 물 그냥 두면",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Humidifier releasing soft mist in a bedroom, warm lamp light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "겨울 가습기",
+      "narration": "건조한 겨울에 가습기는 편하지만 관리가 필요해요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands lifting off the water tank of a humidifier, medium shot, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "물통 분리",
+      "narration": "남은 물은 매일 버리고 새 물로 채워 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands rinsing the water tank under running water, macro, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "깨끗이 헹구기",
+      "narration": "물통 안쪽도 자주 헹궈 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Only hands wiping the inside of the tank with a soft sponge, no harsh chemicals shown, close-up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "부드럽게 세척",
+      "narration": "제품 설명서에 따라 정해진 방법으로 주기적으로 세척하세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Tank drying upside down on a clean kitchen rack, bright morning light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "말려 두기",
+      "narration": "사용하지 않을 때는 완전히 말려 보관하세요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Humidifier mist in a calm bedroom, soft light, gentle drift, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "깨끗한 공기",
+      "narration": "건강하게 쓰려면 청결이 먼저입니다."
+    }
+  ],
+  "description": "가습기 물통을 매일 비우고 세척하는 기본 관리 습관입니다.",
+  "hashtags": [
+    "가습기",
+    "겨울",
+    "청결관리",
+    "살림팁",
+    "생활정보"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "냉장고 정리의 기본 원칙",
+  "hook": "냉장고에서 음식 버리지 마세요",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Full refrigerator interior with cluttered shelves, cold light, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "복잡한 냉장고",
+      "narration": "냉장고 안에서 잊힌 음식, 많이 버리지 않나요?"
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands removing items from fridge shelf and placing them on a kitchen counter, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "다 꺼내기",
+      "narration": "먼저 다 꺼내서 상태를 확인하세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands wiping an empty fridge shelf with a cloth, macro, clean glow, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "선반 닦기",
+      "narration": "빈 선반을 닦아 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Only hands placing items with the earlier expiration at the front of a shelf, clear containers, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "먼저 먹을 것 앞에",
+      "narration": "먼저 먹어야 할 음식은 앞쪽에 두세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Transparent containers neatly arranged in a fridge so the contents are visible, bright light, slow pan, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "투명 용기 사용",
+      "narration": "투명한 용기에 담으면 안이 한눈에 보여요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Neatly organized fridge, soft cool light, gentle dolly back, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "깔끔한 냉장고",
+      "narration": "이 기본만 지켜도 음식물 낭비가 줄어요."
+    }
+  ],
+  "description": "먼저 먹을 음식을 앞쪽에 두는 냉장고 정리 원칙입니다.",
+  "hashtags": [
+    "냉장고정리",
+    "정리수납",
+    "식재료",
+    "살림팁",
+    "자취꿀팁"
+  ]
+}

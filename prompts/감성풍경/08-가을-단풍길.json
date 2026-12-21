@@ -1,0 +1,44 @@
+{
+  "title": "단풍 물든 가을 숲길",
+  "hook": "가을이 깊어 가요",
+  "category": "감성풍경",
+  "target": "pickle",
+  "music": "따뜻한 어쿠스틱 기타와 첼로, 쓸쓸하지만 포근한 분위기",
+  "scenes": [
+    {
+      "seconds": 6,
+      "prompt": "Forest path covered with red and orange fallen leaves, golden sunlight through maple trees, slow forward dolly along the path, warm autumn mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "단풍이 내려앉은 길",
+      "narration": "떨어지는 것도 아름다워요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Close-up of a red maple leaf falling in slow motion with sun flare, shallow depth of field, tranquil mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "나뭇잎 하나가 천천히",
+      "narration": "놓아 주는 것도 용기예요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Misty mountain valley full of autumn colors, morning haze, slow drone glide, rich warm tones, serene mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "안개 낀 가을 산",
+      "narration": "비워야 채워지는 계절,"
+    },
+    {
+      "seconds": 6,
+      "prompt": "Wooden bridge over a calm stream surrounded by autumn leaves, leaves drifting on water, slow pan, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, no text, no people, no faces",
+      "caption": "낙엽이 흐르는 개울",
+      "narration": "지금 이대로도 충분해요."
+    }
+  ],
+  "description": "단풍 가득한 가을 숲길과 산책. 가을 감성 영상. #감성풍경 #힐링 #shorts",
+  "hashtags": [
+    "#감성풍경",
+    "#힐링",
+    "#쇼츠",
+    "#shorts",
+    "#가을",
+    "#단풍",
+    "#가을풍경",
+    "#산책"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "스마트폰 저장 공간 확보하기",
+  "hook": "폰 용량 부족할 때",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Only hands holding a smartphone with a blurred screen without readable content, dark desk, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "용량 부족",
+      "narration": "폰 저장 공간이 부족하다는 알림, 자주 보시죠?"
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands scrolling a phone gallery shown as blurred colorful thumbnails with no readable text, close-up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "사진과 영상",
+      "narration": "대개 가장 큰 용량은 사진과 영상입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Only hands connecting a phone to a laptop with a cable on a desk, blurred screens, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "백업 먼저",
+      "narration": "중요한 사진은 클라우드나 컴퓨터에 먼저 백업해 두세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand pressing and holding an app icon on a phone showing generic abstract icons, macro, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "안 쓰는 앱 삭제",
+      "narration": "안 쓰는 앱은 삭제해 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands deleting items in a blurred downloads list on a phone, close-up, no text, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "다운로드 정리",
+      "narration": "다운로드 폴더의 오래된 파일도 정리해요."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Phone resting on a clean desk beside a plant, soft morning light, gentle tilt, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "여유로운 폰",
+      "narration": "반드시 백업을 확인한 뒤에 지우세요."
+    }
+  ],
+  "description": "사진 백업과 앱·다운로드 정리로 스마트폰 저장 공간을 확보하는 방법입니다.",
+  "hashtags": [
+    "스마트폰팁",
+    "저장공간",
+    "폰정리",
+    "IT기초",
+    "생활정보"
+  ]
+}

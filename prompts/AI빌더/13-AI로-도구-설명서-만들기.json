@@ -1,0 +1,46 @@
+{
+  "title": "AI로 도구 설명서 만들기",
+  "hook": "만들고 나면 설명서가 필요해요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A neat stack of paper documents and a printed report on a desk beside a laptop, hand flipping a page (hand only), soft lamp light, slow pan, studious mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "만든 도구, 나도 잊어버린다",
+      "narration": "만든 도구도 몇 주 지나면 쓰는 법을 잊어버립니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "AI에게 설명서 쓰게 하기",
+      "narration": "AI에게 이 도구의 사용 설명서를 써 달라고 요청하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of an open paper notebook with blurred handwritten notes and a pen on a wooden desk, warm desk lamp light, slow pan across the page, cozy mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "설치와 사용법 두 부분",
+      "narration": "설치하는 법과 쓰는 법, 두 부분이면 충분합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "직접 따라 해 보며 검증",
+      "narration": "설명서대로 직접 따라 해서 빠진 단계를 찾습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A small green plant on a desk beside a laptop glowing in a dark room, gentle light breathing, slow dolly, hopeful mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "미래의 나에게 쓰는 편지",
+      "narration": "설명서는 미래의 나에게 쓰는 편지입니다."
+    }
+  ],
+  "description": "AI로 만든 도구의 사용 설명서를 AI에게 쓰게 하는 방법을 일반 팁으로 소개합니다.",
+  "hashtags": [
+    "설명서",
+    "README",
+    "문서화",
+    "AI활용",
+    "AI빌더"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "컴퓨터가 알아서 매일 실행하게 만들기",
+  "hook": "매일 같은 일, 컴퓨터에게 맡겨요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "An analog desk clock ticking next to a glowing laptop, subtle time-lapse of light shifting from evening to night, slow push-in, patient mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "매일 같은 시간에 실행",
+      "narration": "매일 같은 일을 컴퓨터가 알아서 하게 만들 수 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A dark terminal-style window with blurred lines of text scrolling on a monitor, no readable characters, reflections on the desk, slow push-in, focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "실행할 작업을 먼저 정하기",
+      "narration": "먼저 자동으로 돌릴 작업이 손으로 잘 되는지 확인합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A glowing monitor in a dark room casting cool blue light across a tidy desk, blurred abstract interface shapes on screen, slow push-in, quiet focused mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "예약 기능에 등록하기",
+      "narration": "윈도우의 예약 작업 기능에 시간과 함께 등록합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Extreme close-up of a backlit mechanical keyboard, a hand typing (hand only, no face), soft blue and violet rim light, slow dolly sideways, calm late-night mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "AI에게 설정법 물어보기",
+      "narration": "설정 방법은 AI에게 단계별로 물어보면 됩니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro shot of a pen ticking boxes on a paper checklist, hand only, warm side light, slow tracking shot, satisfying and orderly mood, vertical 9:16, photorealistic, cinematic, shallow depth of field, 4K, no text, no letters, no logos, no faces, no people visible",
+      "caption": "로그 남겨서 확인하기",
+      "narration": "잘 돌았는지 기록을 남기게 해 두면 안심이 됩니다."
+    }
+  ],
+  "description": "예약 실행 기능으로 반복 작업을 자동으로 돌리는 방법을 일반적으로 소개합니다.",
+  "hashtags": [
+    "자동화",
+    "예약실행",
+    "생활자동화",
+    "AI활용",
+    "AI빌더"
+  ]
+}

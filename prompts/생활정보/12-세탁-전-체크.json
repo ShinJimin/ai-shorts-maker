@@ -1,0 +1,52 @@
+{
+  "title": "세탁 전 꼭 확인할 3가지",
+  "hook": "빨래 전에 이 3가지",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Pile of laundry in a basket next to a washing machine, soft daylight, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "빨래 시작",
+      "narration": "세탁기 돌리기 전, 이 세 가지만 확인하세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands checking a jeans pocket and taking out a small item, macro, bright light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "주머니 확인",
+      "narration": "첫째, 주머니를 확인하세요. 물건이 세탁기를 상하게 할 수 있어요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands reading a clothing care label sewn inside a garment, extreme close-up, no readable text, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "세탁 라벨 보기",
+      "narration": "둘째, 옷 안쪽 세탁 라벨을 확인하세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands turning a dark knit sweater inside out, medium shot, soft light, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "뒤집어 빨기",
+      "narration": "셋째, 옷을 뒤집어 빨면 겉감 마찰이 줄어듭니다."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands putting delicate items into a mesh laundry bag and zipping it, close-up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "세탁망 사용",
+      "narration": "속옷이나 얇은 옷은 세탁망에 넣어 주세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Washing machine drum with laundry tumbling, close-up, smooth motion, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "세탁 시작",
+      "narration": "이제 안심하고 돌리면 됩니다."
+    }
+  ],
+  "description": "세탁 전 주머니 확인, 뒤집기, 세탁망 사용 등 기본 체크리스트입니다.",
+  "hashtags": [
+    "세탁꿀팁",
+    "빨래",
+    "살림팁",
+    "옷관리",
+    "생활정보"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "비밀번호 안전하게 관리하는 법",
+  "hook": "같은 비번 쓰고 있다면",
+  "category": "생활정보",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Padlock on a metal gate in soft daylight, close-up with shallow depth, slow push-in, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "계정 보안",
+      "narration": "계정 보안은 비밀번호 관리에서 시작합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Several identical brass keys hanging together on a hook, close-up, serious mood, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "같은 비번 재사용",
+      "narration": "여러 사이트에 같은 비밀번호를 쓰면 하나가 털릴 때 다 위험해져요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands typing on a laptop keyboard, blurred screen, no readable text, macro, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "길고 다른 비번",
+      "narration": "사이트마다 길고 서로 다른 비밀번호를 쓰세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hand holding a smartphone showing a blurred verification screen, no readable text, close-up, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "2단계 인증",
+      "narration": "가능하면 2단계 인증을 켜 두세요."
+    },
+    {
+      "seconds": 5,
+      "prompt": "Only hands using a password manager app on a phone shown as abstract blurred shapes, medium shot, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "관리 도구 활용",
+      "narration": "비밀번호 관리 도구를 쓰는 것도 좋은 방법입니다."
+    },
+    {
+      "seconds": 4,
+      "prompt": "Locked secure padlock on a clean wooden door, calm light, slow tilt, vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no faces, no people visible",
+      "caption": "안전 확보",
+      "narration": "오늘 하나만 바꿔 보세요."
+    }
+  ],
+  "description": "비밀번호 재사용 금지와 2단계 인증 등 기본적인 계정 보안 습관입니다.",
+  "hashtags": [
+    "비밀번호",
+    "보안",
+    "계정관리",
+    "IT기초",
+    "생활정보"
+  ]
+}

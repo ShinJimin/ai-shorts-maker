@@ -1,0 +1,13 @@
+# 만든 결과물·참고 자료·모델은 올리지 않음 (용량, 저작권, 개인 자료)
+build/
+out/
+ref/
+ai-img/
+ai-clips/
+local-ai/build/
+*.mp4
+*.png
+*.jpg
+*.wav
+__pycache__/
+.venv/

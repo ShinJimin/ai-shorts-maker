@@ -1,0 +1,46 @@
+{
+  "title": "AI로 작은 웹페이지 첫 시도",
+  "hook": "웹페이지, 한 페이지부터 시작",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A hand drawing a rough rectangle with a pencil on a napkin like a sketched layout, hands only, cafe table, soft window light, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "작은 웹페이지 하나 만들기",
+      "narration": "AI와 함께 작은 웹페이지 하나를 만들어 봅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A single blank white sheet pinned to a cork board under a spotlight, slow push-in, quiet studio, 70mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "먼저 종이에 구상하기",
+      "narration": "먼저 종이에 어떤 모양일지 대충 그려 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand drawing a thin cross-shaped layout of boxes on graph paper, hands only, top-down, cool morning light, slow slider, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "한 화면만 만들어 달라고",
+      "narration": "여러 기능 말고 한 화면만 만들어 달라고 요청합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A laptop opened on a balcony showing a soft glowing blank browser window at dusk, city lights blurred, slow push-in, 35mm lens, teal and orange, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "브라우저로 바로 열어 확인",
+      "narration": "만들어진 파일은 브라우저로 열어서 바로 확인합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Hand using a tiny paintbrush to touch up one corner of a small wooden model house, hands only, macro, warm light, 100mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "안 맞으면 한 줄씩",
+      "narration": "마음에 안 드는 곳은 한 줄씩 짚어서 고쳐 달라고 하세요."
+    }
+  ],
+  "description": "코딩을 모르는 사람이 AI와 함께 아주 작은 웹페이지를 만들어 보는 첫 시도 방법입니다.",
+  "hashtags": [
+    "웹페이지",
+    "AI코딩",
+    "입문",
+    "Claude",
+    "AI빌더"
+  ]
+}

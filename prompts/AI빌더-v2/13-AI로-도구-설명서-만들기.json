@@ -1,0 +1,46 @@
+{
+  "title": "AI로 도구 설명서 만들기",
+  "hook": "만들고 나면 설명서가 필요해요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A dusty box of forgotten gadgets pulled from a shelf in an attic, shafts of light through a skylight, slow dolly, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "만든 도구, 나도 잊어버린다",
+      "narration": "만든 도구도 몇 주 지나면 쓰는 법을 잊어버립니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand placing a small manual booklet on a clean desk next to a gadget, hands only, soft diffuse light, top-down, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "AI에게 설명서 쓰게 하기",
+      "narration": "AI에게 이 도구의 사용 설명서를 써 달라고 요청하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Two puzzle pieces labeled by color only held apart then joined by fingers, hands only, bright studio, macro, 90mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "설치와 사용법 두 부분",
+      "narration": "설치하는 법과 쓰는 법, 두 부분이면 충분합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand following a recipe card while mixing a bowl on a kitchen counter, hands only, steam and warm light, slow handheld, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "직접 따라 해 보며 검증",
+      "narration": "설명서대로 직접 따라 해서 빠진 단계를 찾습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "An old-fashioned mailbox opening under autumn trees as an envelope is slid in, hands only, golden hour, slow rack focus, 85mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "미래의 나에게 쓰는 편지",
+      "narration": "설명서는 미래의 나에게 쓰는 편지입니다."
+    }
+  ],
+  "description": "AI로 만든 도구의 사용 설명서를 AI에게 쓰게 하는 방법을 일반 팁으로 소개합니다.",
+  "hashtags": [
+    "설명서",
+    "README",
+    "문서화",
+    "AI활용",
+    "AI빌더"
+  ]
+}

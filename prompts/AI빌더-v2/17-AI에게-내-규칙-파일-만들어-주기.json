@@ -1,0 +1,46 @@
+{
+  "title": "AI에게 내 규칙 파일 만들어 주기",
+  "hook": "같은 말을 매번 반복하고 있다면",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A parrot-shaped paper origami repeating in a row of identical copies on a shelf, soft light, slow lateral dolly, 70mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "같은 말을 또 하고 있다면",
+      "narration": "AI에게 같은 말을 계속 반복하고 있지 않나요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand sliding a single slim file folder into a drawer of a wooden desk, hands only, warm light, close-up, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "규칙을 한 파일에 모으기",
+      "narration": "반복되는 지시를 파일 하나에 모아 두세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Three keys on a ring dangling over a desk, each a different color, swinging gently, macro, 100mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "말투, 금지, 작업 위치",
+      "narration": "말투, 하지 말 것, 저장 위치 정도면 시작하기 충분합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand switching on a lamp at a dim desk as the room lights up, hands only, slow rack focus, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "AI가 시작할 때 읽게 하기",
+      "narration": "AI가 작업 시작 때 그 파일을 읽도록 설정합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A short pencil next to a long unsharpened pencil on a table, hand holding the short one up, hands only, bright minimal light, 85mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "짧게 유지하는 게 핵심",
+      "narration": "길어지면 안 읽으니 짧게 유지하는 게 핵심입니다."
+    }
+  ],
+  "description": "AI에게 매번 같은 지시를 반복하지 않도록 규칙 파일을 만들어 두는 방법을 일반 팁으로 소개합니다.",
+  "hashtags": [
+    "규칙파일",
+    "프롬프트",
+    "Claude",
+    "Codex",
+    "AI빌더"
+  ]
+}

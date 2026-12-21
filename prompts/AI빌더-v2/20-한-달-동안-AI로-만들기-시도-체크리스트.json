@@ -1,0 +1,52 @@
+{
+  "title": "한 달 동안 AI로 만들기, 시도 체크리스트",
+  "hook": "한 달 해볼 사람을 위한 순서",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A calendar page for one month with a pencil circle on the first date, top-down, soft daylight, slow push-in, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "한 달, 무엇부터 할까",
+      "narration": "AI로 뭔가 만들어 보고 싶다면 순서가 중요합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand writing a list of annoying chores on a notepad, hands only, rainy window light, overhead, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "첫 주는 불편한 일 적기",
+      "narration": "첫 주에는 내 일상에서 귀찮은 일을 적어 봅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A tiny seedling sprouting in a small pot on a windowsill, time-lapse feel, soft morning light, macro 100mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "둘째 주는 작은 것 하나",
+      "narration": "둘째 주에는 가장 작은 기능 하나만 만들어 봅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand adding a line to a worn diary with a pencil and a bandage nearby, hands only, warm lamp light, slow slider, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "셋째 주는 고치고 기록하기",
+      "narration": "셋째 주에는 고치면서 실패 기록을 남깁니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A pocket watch next to a stack of coins on a velvet cloth, side light, slow orbit, macro 90mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "넷째 주는 비용과 시간 정리",
+      "narration": "마지막 주에는 든 비용과 시간을 돌아봅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A stack of crumpled paper balls beside one smoothed flat sheet, hand flattening it, hands only, top-down, bright light, 40mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "실패도 자료가 된다",
+      "narration": "실패한 기록도 다음 시도에는 소중한 자료가 됩니다."
+    }
+  ],
+  "description": "AI로 생활 도구를 만들어 보려는 초보자를 위한 한 달 시도 순서를 일반 가이드로 정리했습니다.",
+  "hashtags": [
+    "입문",
+    "체크리스트",
+    "AI빌더",
+    "코딩몰라도",
+    "AI활용"
+  ]
+}

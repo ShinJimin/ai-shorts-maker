@@ -1,0 +1,52 @@
+{
+  "title": "AI가 지어낸 답 잡는 법",
+  "hook": "AI는 모르면서도 자신 있게 말합니다",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Overhead view of a desk with crumpled paper question-mark-shaped notes slowly drifting down and scattering over a notebook, soft grey daylight, slow descent, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "AI는 모르면서 자신 있다",
+      "narration": "AI는 모르는 것도 아주 자신 있게 말할 때가 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand holding a magnifying glass over a printed paper footnote, hands only, warm library lamp, shallow depth of field, slow push-in, 85mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "근거를 같이 달라고 하기",
+      "narration": "답과 함께 근거와 출처를 달라고 요청해 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand opening a heavy old library book at a bookshelf aisle, hands only, dusty sunbeams, slow tracking along the shelves, 40mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "출처는 직접 열어 보기",
+      "narration": "출처가 나오면 실제로 있는지 직접 열어서 확인합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Two identical glass chess pieces facing each other on a board with different colored lights, one amber one cyan, slow orbit, 100mm macro lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "다른 AI에게 되물어보기",
+      "narration": "같은 질문을 다른 AI에게도 해서 답을 비교해 봅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A single open door in a foggy hallway with soft backlight, an empty chair in front of it, slow dolly forward, quiet mood, 24mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "모르면 모른다고 하라고",
+      "narration": "확실하지 않으면 모른다고 말해 달라고 미리 부탁하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a hand with a yellow highlighter marking a row of blurred numbers on a printed sheet, hands only, bright office light, slow lateral move, 70mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "숫자와 날짜는 한 번 더",
+      "narration": "숫자, 날짜, 이름은 특히 한 번 더 확인하세요."
+    }
+  ],
+  "description": "AI가 그럴듯하게 지어낸 답을 가려내는 간단한 확인 습관을 일반 팁으로 소개합니다.",
+  "hashtags": [
+    "AI환각",
+    "팩트체크",
+    "AI활용",
+    "Claude",
+    "AI빌더"
+  ]
+}

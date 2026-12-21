@@ -1,0 +1,46 @@
+{
+  "title": "컴퓨터가 알아서 매일 실행하게 만들기",
+  "hook": "매일 같은 일, 컴퓨터에게 맡겨요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A sunrise time-lapse over a quiet apartment window with a laptop silhouette on the sill, warm pink and gold light, 24mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "매일 같은 시간에 실행",
+      "narration": "매일 같은 일을 컴퓨터가 알아서 하게 만들 수 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand pressing a toaster lever down in a morning kitchen, hands only, soft steam, slow close-up, 70mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "실행할 작업을 먼저 정하기",
+      "narration": "먼저 자동으로 돌릴 작업이 손으로 잘 되는지 확인합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A wall clock with a calm ticking second hand, close-up, side light, slow push-in, 100mm macro lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "예약 기능에 등록하기",
+      "narration": "윈도우의 예약 작업 기능에 시간과 함께 등록합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand following a printed step-by-step guide with a finger running down each line, hands only, desk lamp light, slow handheld, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "AI에게 설정법 물어보기",
+      "narration": "설정 방법은 AI에게 단계별로 물어보면 됩니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A notebook ledger with dated pencil ticks and a mug of tea, top-down, calm evening light, slow slider, 40mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "로그 남겨서 확인하기",
+      "narration": "잘 돌았는지 기록을 남기게 해 두면 안심이 됩니다."
+    }
+  ],
+  "description": "예약 실행 기능으로 반복 작업을 자동으로 돌리는 방법을 일반적으로 소개합니다.",
+  "hashtags": [
+    "자동화",
+    "예약실행",
+    "생활자동화",
+    "AI활용",
+    "AI빌더"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "터미널이 무서울 때 시작하는 법",
+  "hook": "검은 화면, 처음엔 누구나 무섭습니다",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A pitch-black computer monitor reflecting a dim desk lamp, a small cursor-like glow, slow push-in, moody noir tones, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "검은 화면이 무서울 때",
+      "narration": "검은 명령 창은 처음 보면 누구나 무섭습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand holding a phrasebook-like paper dictionary beside a laptop, hands only, soft window light, slow tilt, 50mm lens, calm, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "명령어는 외우지 않기",
+      "narration": "명령어는 외울 필요 없습니다. 하고 싶은 일을 AI에게 말하면 됩니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand holding a magnifier over a small paper label on a power strip switch, hands only, cool white light, macro, 100mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "실행 전에 뜻 물어보기",
+      "narration": "실행하기 전에 이 명령이 뭘 하는지 먼저 물어보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A red hazard-striped caution tape across a doorway with soft warm light behind, slow dolly in, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "지우는 명령은 특히 조심",
+      "narration": "삭제 관련 명령은 반드시 뜻을 확인하고 실행합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A child-safe empty sandbox with a small shovel in warm afternoon light, slow orbit, low angle, 28mm lens, playful practice mood, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "연습용 폴더에서 시작",
+      "narration": "중요한 파일이 없는 연습용 폴더에서 시작하세요."
+    }
+  ],
+  "description": "터미널이라는 검은 창이 낯선 분들을 위해 안전하게 시작하는 요령을 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "터미널",
+    "명령어",
+    "입문",
+    "코딩몰라도",
+    "AI빌더"
+  ]
+}

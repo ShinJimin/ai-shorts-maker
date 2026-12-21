@@ -1,0 +1,52 @@
+{
+  "title": "깃허브 처음 써보기",
+  "hook": "깃허브, 무섭지 않아요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A cluttered branching tree of glowing fiber-optic cables in a dark room, soft purple light, slow crane up, 24mm lens, mysterious but friendly, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "깃허브, 처음엔 낯설다",
+      "narration": "깃허브는 처음 보면 낯설지만, 핵심은 단순합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand sliding a blank notebook onto a shelf of identical notebooks with dated colored spines, hands only, warm study light, slow pan, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "코드를 저장하는 공책",
+      "narration": "쉽게 말해 작업 기록을 버전별로 남겨 두는 공책입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A fingertip pressing a single key on a laptop beside a freshly made empty folder icon-shaped paper cutout on the desk, bright minimal white room, top-down, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "계정 만들고 저장소 만들기",
+      "narration": "계정을 만들고 저장소라는 폴더 하나를 만들어 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand pressing a rubber stamp onto a sheet of paper leaving a blurred inked seal, hands only, side light, macro slow-motion, 90mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "커밋은 저장 버튼",
+      "narration": "커밋은 지금 상태를 이름 붙여 저장하는 일입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A wooden rewind-style hand crank music box with its comb turning backward, soft golden light, macro slow rotation, 100mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "망쳐도 되돌릴 수 있다",
+      "narration": "가장 큰 장점은 망쳐도 이전으로 되돌릴 수 있다는 점입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand pointing at a printed cheat-sheet of blurred shapes on a cafe table next to a latte, hands only, rainy window background, slow handheld push-in, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "AI에게 명령어 물어보기",
+      "narration": "명령어는 외우지 말고 AI에게 물어보며 해 보세요."
+    }
+  ],
+  "description": "코딩을 몰라도 깃허브에서 시작해 볼 수 있는 첫 단계를 일반 가이드로 정리했습니다.",
+  "hashtags": [
+    "깃허브",
+    "GitHub",
+    "입문",
+    "코딩몰라도",
+    "AI빌더"
+  ]
+}

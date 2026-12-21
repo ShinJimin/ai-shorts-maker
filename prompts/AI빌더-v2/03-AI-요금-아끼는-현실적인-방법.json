@@ -1,0 +1,52 @@
+{
+  "title": "AI 요금 아끼는 현실적인 방법",
+  "hook": "AI 요금, 생각보다 새는 곳이 있어요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Slow-motion coins trickling through a crack in a ceramic piggy bank onto a wooden table, warm kitchen light, macro 90mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "AI 요금, 어디서 새나",
+      "narration": "AI를 쓰다 보면 요금이 은근히 새는 지점이 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A long paper receipt roll unspooling down a staircase in cool stairwell light, high-angle looking down, slow follow, 24mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "긴 대화는 비용이 커진다",
+      "narration": "대화가 길어질수록 매번 지난 내용을 다시 읽어서 비용이 늘어납니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand tearing a fresh blank page from a notepad and laying it on a clean desk (hands only), bright morning daylight, top-down, slow push-in, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "작업마다 새 대화",
+      "narration": "작업이 바뀌면 새 대화를 여는 습관이 가장 효과적입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A small feather and a heavy iron dumbbell side by side on a gym bench, soft dramatic side light, slow slider move, 70mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "쉬운 일은 가벼운 모델",
+      "narration": "간단한 일은 가벼운 모델에게, 어려운 일만 무거운 모델에게 맡겨 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Hand flipping the pages of a small paper calendar with pencil tally marks (hands only), sunny cafe table with a coffee cup out of focus, slow handheld, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "사용량 기록해 보기",
+      "narration": "한 주 동안 얼마나 쓰는지 메모해 보면 낭비가 보입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Two paper receipts laid on a glass desk, a hand sliding a pocket calculator between them (hands only), neon-pink and cyan bar light reflections, slow dolly, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "정액제 vs 사용량 비교",
+      "narration": "내 사용 패턴에 맞는 요금 방식인지도 확인해 보세요."
+    }
+  ],
+  "description": "AI 사용료가 부담될 때 시도해 볼 만한 절약 습관을 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "AI요금",
+    "절약",
+    "Claude",
+    "Codex",
+    "AI빌더"
+  ]
+}

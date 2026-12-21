@@ -1,0 +1,46 @@
+{
+  "title": "긴 문서를 AI에게 요약시키는 법",
+  "hook": "긴 문서, 읽기 전에 AI에게",
+  "category": "AI빌더",
+  "target": "pickle",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A towering stack of thick bound documents on a desk in a quiet office, cool overhead fluorescent light, slow tilt up, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "긴 문서 앞에서 막막할 때",
+      "narration": "수십 쪽짜리 문서 앞에서 막막하다면 AI가 도울 수 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand placing a small figurine of a person-shaped wooden mannequin beside a stack of papers, hands only, warm light, macro, 90mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "누가 읽을지 먼저 알려주기",
+      "narration": "누가 읽는 요약인지 먼저 알려 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand dividing a loaf of bread into three equal slices on a wooden board, hands only, kitchen light, close-up, 70mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "원하는 분량과 형식 지정",
+      "narration": "세 줄 요약처럼 분량과 형식을 정해 줍니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Two printed pages laid side by side, a hand running a ruler across matching lines, hands only, top-down, cool light, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "중요한 부분은 원문 대조",
+      "narration": "중요한 숫자와 결론은 원문과 꼭 대조하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A closed grey filing cabinet with a heavy brass padlock in a dim office, slow push-in, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "민감한 문서는 올리지 않기",
+      "narration": "개인정보가 든 문서는 올리지 않는 게 원칙입니다."
+    }
+  ],
+  "description": "긴 PDF나 문서를 AI로 요약할 때 정확도를 높이는 방법을 일반 팁으로 소개합니다.",
+  "hashtags": [
+    "문서요약",
+    "PDF",
+    "AI활용",
+    "생산성",
+    "AI빌더"
+  ]
+}

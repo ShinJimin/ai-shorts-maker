@@ -1,0 +1,46 @@
+{
+  "title": "에러 메시지는 통째로 보여주세요",
+  "hook": "에러, 요약하지 말고 그대로",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A red warning light blinking on a dark control panel, tight close-up, slow push-in, red glow on metal, 85mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "에러가 났다면 일단 복사",
+      "narration": "에러가 나면 놀라지 말고 일단 복사부터 하세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand pressing a photocopier lid down, a bright scan light sweeping underneath, hands only, office setting, slow handheld, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "설명 말고 원문 그대로",
+      "narration": "내 말로 요약하지 말고 원문 그대로 붙여 넣습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand placing a small sticky tag on the edge of a printed page to mark a spot, hands only, side lit, macro, 90mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "무엇을 하다 났는지 함께",
+      "narration": "어떤 작업을 하다가 났는지도 한 줄 덧붙입니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Row of identical light switches on a wall, a finger flicking only one up, hands only, clean white wall, slow dolly, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "한 번에 하나씩 고치기",
+      "narration": "고칠 방법이 여러 개면 한 번에 하나씩 적용해 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A detective-style desk with a magnifying glass over a torn piece of paper, warm lamp light, slow orbit, 60mm macro lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "해결되면 원인도 물어보기",
+      "narration": "해결되면 원인도 물어봐야 같은 실수를 줄입니다."
+    }
+  ],
+  "description": "오류가 났을 때 AI에게 어떻게 알려야 해결이 빨라지는지 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "에러",
+    "오류해결",
+    "AI활용",
+    "코딩몰라도",
+    "AI빌더"
+  ]
+}

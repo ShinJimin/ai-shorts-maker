@@ -1,0 +1,46 @@
+{
+  "title": "AI에게 먼저 계획부터 세우게 하기",
+  "hook": "만들기 전에 계획부터 받으세요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A toy car speeding off the edge of a wooden table in slow motion, low angle, harsh midday light, 85mm lens, tension, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "바로 만들게 하면 망한다",
+      "narration": "바로 만들게 하면 엉뚱한 방향으로 갈 때가 많습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand writing a bullet list on a whiteboard-sized sheet taped to a wall, hands only, even daylight, slow lateral dolly, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "먼저 계획만 써 달라고",
+      "narration": "코드는 쓰지 말고 계획만 먼저 써 달라고 요청해 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand crossing out one line with a red pen and adding a new line on a printed outline, hands only, top-down, warm lamp light, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "계획에서 빼고 더하기",
+      "narration": "계획을 읽고 필요 없는 건 빼고, 빠진 건 더합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A green traffic light glowing in a foggy city street at dawn, slow rack focus from foreground to the light, 135mm telephoto, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "승인하면 그때 시작",
+      "narration": "마음에 들면 그때 시작하라고 말해 줍니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "An hourglass on a desk with sand falling beside a stack of finished papers, golden hour window light, slow slider, 60mm macro lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "수정 시간이 크게 줄어든다",
+      "narration": "처음엔 느려 보여도 다시 만드는 시간이 줄어듭니다."
+    }
+  ],
+  "description": "AI에게 바로 코드를 짜게 하기보다 계획을 먼저 받아 보는 방법을 소개합니다.",
+  "hashtags": [
+    "AI계획",
+    "프롬프트",
+    "Claude",
+    "Codex",
+    "AI빌더"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "AI 모델 골라 쓰는 기준",
+  "hook": "모든 일에 비싼 AI는 필요 없어요",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A row of toy vehicles from a bicycle to a truck lined up on a shelf, soft daylight, slow lateral dolly, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "모든 일에 같은 AI?",
+      "narration": "모든 일을 가장 비싼 AI에게 시킬 필요는 없습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A small bicycle leaning against a doorframe in a sunny hallway, slow push-in, shallow depth of field, 85mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "간단한 일은 가벼운 모델",
+      "narration": "이름 바꾸기나 요약 같은 일은 가벼운 모델이면 충분합니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A massive steel cargo crane lifting a container at a harbor at blue hour, slow low angle tilt up, 24mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "어려운 설계는 무거운 모델",
+      "narration": "설계처럼 어려운 판단은 성능 좋은 모델에게 맡깁니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Two receipts side by side, one short and one long, laid on a table, hand pointing at the difference (hands only), top-down, cool light, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "비용 차이를 비교해 보기",
+      "narration": "같은 일을 두 모델로 돌려 비용과 품질을 비교해 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand sticking a laminated chart of colored dots on a fridge door, hands only, warm kitchen light, slow push-in, 40mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "내 기준표를 메모해 두기",
+      "narration": "내 작업별 기준표를 메모해 두면 고민이 줄어듭니다."
+    }
+  ],
+  "description": "작업 난이도에 따라 AI 모델을 나눠 쓰는 기준을 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "AI모델",
+    "Claude",
+    "Codex",
+    "Gemini",
+    "AI빌더"
+  ]
+}

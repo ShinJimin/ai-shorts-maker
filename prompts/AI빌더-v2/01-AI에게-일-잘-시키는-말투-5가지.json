@@ -1,0 +1,52 @@
+{
+  "title": "AI에게 일 잘 시키는 말투 5가지",
+  "hook": "AI가 말을 못 알아듣는 게 아닙니다",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "Slow push-in on a backlit mechanical keyboard in a dark room, one hand mid-keystroke (hands only), blue and violet rim light, 85mm lens, shallow depth of field, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "AI가 못 알아듣는 게 아님",
+      "narration": "같은 AI인데 결과가 들쭉날쭉하다면, 말투 때문일 수 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Top-down shot of an open notebook with a single circled star drawn in pen and a hand resting beside it (hands only), warm desk lamp pool of light, slow pan right, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "1. 목적부터 말하기",
+      "narration": "첫째, 무엇을 하려는지 목적부터 먼저 말해 주세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Macro of a pen tip ticking the last box on a paper checklist, hand only, cool morning window light, slow lateral tracking, 100mm macro lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "2. 완성 기준 적기",
+      "narration": "둘째, 어떻게 되면 성공인지 기준을 한 줄 적습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A wall of colorful sticky notes, a hand peeling one off to separate it from the rest (hands only), soft overcast daylight, gentle rack focus, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "3. 한 번에 하나씩",
+      "narration": "셋째, 요청은 한 번에 하나씩 쪼개서 보냅니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Close-up of a red wax-style stop sign token and a fingertip pushing a fragile glass vase away from the table edge, low angle, neutral studio light, slow dolly in, 40mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "4. 하지 말 것도 말하기",
+      "narration": "넷째, 건드리면 안 되는 것도 미리 말해 둡니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "Overhead shot of a hand sketching a blueprint-style floor plan on graph paper with a ruler, golden late-afternoon light, slow crane-down, 28mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "5. 먼저 계획부터 요청",
+      "narration": "다섯째, 바로 만들기 전에 계획부터 보여 달라고 하세요."
+    }
+  ],
+  "description": "AI에게 일을 시킬 때 결과가 확 달라지는 말투 다섯 가지를 정리했습니다. 일반적인 팁이며 상황에 맞게 바꿔 쓰세요.",
+  "hashtags": [
+    "AI활용",
+    "프롬프트",
+    "Claude",
+    "코딩몰라도",
+    "AI빌더"
+  ]
+}

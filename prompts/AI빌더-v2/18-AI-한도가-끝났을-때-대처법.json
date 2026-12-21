@@ -1,0 +1,46 @@
+{
+  "title": "AI 한도가 끝났을 때 대처법",
+  "hook": "한도 초과, 작업이 멈췄다면",
+  "category": "AI빌더",
+  "target": "둘다",
+  "scenes": [
+    {
+      "seconds": 5,
+      "prompt": "A row of candles burning down to nubs on a table, dark room, warm flicker, slow push-in, 85mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "한도 초과, 갑자기 멈춤",
+      "narration": "작업 중간에 사용 한도가 끝나 멈출 때가 있습니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand tucking a folded paper map into a small backpack pocket, hands only, outdoor trail light, close-up, 50mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "지금까지 진행상황 메모",
+      "narration": "먼저 어디까지 했는지 한 장으로 정리해 둡니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A baton being passed from one hand to another in a relay on a track, hands only, golden light, slow motion, 70mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "다른 AI로 이어서 하기",
+      "narration": "다른 AI에게 그 메모를 주고 이어 가 보세요."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A hand turning a sand timer on a desk and watching it refill, hands only, quiet blue light, macro, 100mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "한도 풀리는 시간 확인",
+      "narration": "한도가 다시 풀리는 시간을 알아 두면 계획이 쉬워집니다."
+    },
+    {
+      "seconds": 6,
+      "prompt": "A car dashboard fuel needle pointing at full as a hand holds the wheel, hands only, soft night road light, slow push-in, 35mm lens, vertical 9:16, photorealistic, no text, no faces",
+      "caption": "남은 사용량 미리 확인",
+      "narration": "큰 작업 전에는 남은 사용량을 미리 확인하세요."
+    }
+  ],
+  "description": "AI 사용 한도에 걸렸을 때 작업을 이어 가는 현실적인 방법을 일반 팁으로 정리했습니다.",
+  "hashtags": [
+    "사용한도",
+    "AI요금",
+    "Claude",
+    "Codex",
+    "AI빌더"
+  ]
+}
